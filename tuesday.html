@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>A Tuesday with an Operational Partner - Ferrister Mirembe</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
@@ -523,6 +524,265 @@ body {
   .tz-bar { gap: 6px; }
   .tl-time { width: 52px; font-size: 10px; }
 }
+
+/* ==========================================
+   MFERRISTER BRAND STYLING
+   Burgundy · Blush · White
+========================================== */
+
+:root {
+  --bg: #FFFFFF;
+  --navy: #70020F;
+  --yellow: #70020F;
+  --yellow-d: #4D0009;
+  --slate: #FCF5F6;
+  --slate-l: #F4E1E5;
+  --text: #292326;
+  --muted: #756A6D;
+  --border: #E9DADD;
+
+  --red: #70020F;
+  --red-bg: #F4E1E5;
+  --green: #70020F;
+  --green-bg: #FCF5F6;
+  --purple: #8E2632;
+  --purple-bg: #F8EBED;
+  --orange: #8E2632;
+}
+
+body,
+body * {
+  font-family: 'Work Sans', sans-serif !important;
+}
+
+h1, h2, h3,
+.hero h1,
+.eyebrow,
+.section-label,
+.section-title,
+.ba-header,
+.ba-time,
+.ba-title,
+.tl-time,
+.tl-card-title,
+.tool-tag,
+.oc-time,
+.oc-title,
+.bl-main,
+.bl-stat,
+.cta-link {
+  font-family: 'Jost', sans-serif !important;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.hero h1,
+.hero h1 span {
+  color: var(--burgundy, #70020F);
+}
+
+.eyebrow,
+.section-label,
+.section-title {
+  color: #70020F;
+}
+
+.hero-sub,
+.section-desc,
+.ba-note,
+.tl-card-desc,
+.oc-desc,
+.bl-sub {
+  color: var(--muted);
+}
+
+/* Timezone bar */
+.tz-pill {
+  background: #FCF5F6 !important;
+  border-color: #E9DADD !important;
+}
+
+.tz-dot {
+  background: #70020F;
+}
+
+.tz-city {
+  color: #756A6D;
+}
+
+.tz-time {
+  color: #292326;
+}
+
+/* Before and after */
+.ba-col {
+  border-color: var(--border);
+}
+
+.ba-header.chaos,
+.ba-header.order {
+  background: #F4E1E5;
+  color: #70020F;
+  border-color: #EAC5CC;
+}
+
+.ba-body {
+  background: #FFFFFF;
+}
+
+.ba-slot.clash,
+.ba-slot.ok,
+.ba-slot.buffer,
+.ba-slot.deep,
+.ba-slot.warn {
+  background: #FCF5F6;
+  border: 1px solid #E9DADD;
+}
+
+.ba-title {
+  color: #292326;
+}
+
+.clash-tag,
+.ok-tag,
+.buf-tag {
+  background: #70020F;
+  color: #FFFFFF;
+}
+
+/* Timeline */
+.timeline::before,
+.tl-line {
+  background: #E9DADD;
+}
+
+.tl-dot {
+  border-color: #FFFFFF;
+}
+
+.tl-card {
+  background: #FCF5F6;
+  border-color: #E9DADD;
+}
+
+.tl-card-title {
+  color: #70020F;
+}
+
+.type-meeting,
+.type-buffer,
+.type-deep,
+.type-client,
+.type-board,
+.type-ops {
+  background: #FCF5F6;
+  border-color: #EAC5CC;
+}
+
+.dot-meeting,
+.dot-buffer,
+.dot-deep,
+.dot-client,
+.dot-board,
+.dot-ops {
+  background: #70020F;
+}
+
+/* Tool labels */
+.tool-tag[class*="tag-"] {
+  background: #F4E1E5;
+  color: #70020F;
+  border: 1px solid #EAC5CC;
+}
+
+/* Outcome cards */
+.outcome-card {
+  background: #FCF5F6;
+  border-color: #E9DADD;
+}
+
+.oc-yellow::before,
+.oc-green::before,
+.oc-purple::before,
+.oc-blue::before,
+.oc-orange::before {
+  background: #70020F;
+}
+
+.oc-title {
+  color: #70020F;
+}
+
+.oc-never {
+  color: #70020F;
+  background: #F4E1E5;
+  border-left-color: #70020F;
+}
+
+/* Bottom statement */
+.bottom-line {
+  background: #70020F;
+  border-top: 3px solid #EAC5CC;
+}
+
+.bl-main {
+  color: #FFFFFF;
+}
+
+.bl-sub {
+  color: #F4E1E5;
+}
+
+.bl-stat {
+  color: #FFFFFF;
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.25);
+}
+
+.cta-link {
+  color: #70020F;
+  background: #FFFFFF;
+  border: 1px solid #FFFFFF;
+}
+
+.cta-link:hover {
+  background: #F4E1E5;
+  opacity: 1;
+}
+
+/* Attribution */
+.attribution {
+  background: #FFFFFF;
+  color: #756A6D;
+}
+
+.attribution a {
+  color: #70020F;
+}
+
+.divider {
+  border-color: #E9DADD;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .hero {
+    padding: 3rem 1.25rem 2rem;
+  }
+
+  .section {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .bottom-line {
+    padding: 2.5rem 1.25rem;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -889,11 +1149,10 @@ body {
     <span class="bl-stat">🛠 8 tools deployed</span>
     <span class="bl-stat">✓ 0 things fell through</span>
   </div>
-  <a href="mailto:pa.mferrister@gmail.com?subject=Operational Partner — Let's talk" class="cta-link">Work with me ↗</a>
-</div>
+ <a href="mailto:mferrister@gmail.com?subject=Operational Partner — Let's talk" class="cta-link">Work with me ↗</a>
 
 <div class="attribution">
-  Built by <a href="https://mferrister.github.io">Ferrister Mirembe</a> · Virtual Assistant & Operations Support · Masaka, Uganda · <a href="mailto:pa.mferrister@gmail.com">pa.mferrister@gmail.com</a>
+  Built by <a href="https://mferrister.github.io">Ferrister Mirembe</a> · Virtual Assistant & Operations Support · Masaka, Uganda · <a href="mailto:mferrister@gmail.com">mferrister@gmail.com</a>
 </div>
 
 <script>
