@@ -5,41 +5,52 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>How Amara's Company Runs — Ferrister Mirembe</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 
-:root {
-  --bg:        #0D1B2A;
-  --navy:      #1B396B;
-  --yellow:    #F5C742;
-  --yellow-d:  #B8940A;
-  --slate:     #2A3F55;
-  --slate-l:   #3A5470;
-  --text:      #E8F4F8;
-  --muted:     #8BA6BE;
-  --border:    #243448;
-  --red:       #FF6B6B;
-  --red-bg:    #2D1A1A;
-  --green:     #4ECDC4;
-  --green-bg:  #1A2D2C;
-  --purple:    #C77DFF;
-  --purple-bg: #251A2D;
-  --orange:    #FF9F43;
-  --orange-bg: #2D1F0A;
-  --blue:      #6EA8FE;
-  --blue-bg:   #1A2030;
 
-  --excel-c:   #1E6B43;
-  --excel-bg:  #0F2A1C;
-  --excel-bd:  #1A4030;
-  --drive-c:   #4285F4;
-  --drive-bg:  #0F1E35;
-  --drive-bd:  #1A2D55;
-  --notion-c:  #E8E8E8;
-  --notion-bg: #1A1A2E;
-  --notion-bd: #2A2A45;
+:root {
+  --bg: #FFFFFF;
+  --navy: #70020F;
+  --yellow: #70020F;
+  --yellow-d: #4D0009;
+
+  --slate: #FCF5F6;
+  --slate-l: #F4E1E5;
+
+  --text: #292326;
+  --muted: #756A6D;
+  --border: #E9DADD;
+
+  --red: #70020F;
+  --red-bg: #F8EBED;
+
+  --green: #70020F;
+  --green-bg: #FCF5F6;
+
+  --purple: #8E2632;
+  --purple-bg: #F8EBED;
+
+  --orange: #8E2632;
+  --orange-bg: #F4E1E5;
+
+  --blue: #8E2632;
+  --blue-bg: #FCF5F6;
+
+  --excel-c: #70020F;
+  --excel-bg: #F8EBED;
+  --excel-bd: #E9DADD;
+
+  --drive-c: #70020F;
+  --drive-bg: #FCF5F6;
+  --drive-bd: #E9DADD;
+
+  --notion-c: #292326;
+  --notion-bg: #F4E1E5;
+  --notion-bd: #E9DADD;
 }
 
 body {
@@ -520,6 +531,97 @@ body {
   .before-grid { grid-template-columns: 1fr; }
   .item-grid   { grid-template-columns: 1fr; }
 }
+
+/* Brand colour overrides */
+
+.excel-card .tool-name,
+.drive-card .tool-name,
+.notion-card .tool-name,
+.excel-card .item-name,
+.drive-card .item-name,
+.notion-card .item-name {
+  color: #70020F;
+}
+
+.excel-card .tool-header,
+.drive-card .tool-header,
+.notion-card .tool-header {
+  background: #FCF5F6;
+}
+
+.excel-card .item-card,
+.drive-card .item-card,
+.notion-card .item-card {
+  background: #FCF5F6;
+  border-color: #E9DADD;
+}
+
+.excel-icon,
+.drive-icon,
+.notion-icon {
+  background: #F4E1E5;
+}
+
+.tag-excel,
+.tag-drive,
+.tag-notion,
+.tag-you,
+.tag-fathom {
+  background: #F4E1E5;
+  color: #70020F;
+  border-color: #E9DADD;
+}
+
+.tool-card {
+  border-color: #E9DADD;
+}
+
+.tool-card:hover {
+  border-color: #70020F;
+}
+
+.workflow-tab.active {
+  background: #70020F;
+  color: #FFFFFF;
+  border-color: #70020F;
+}
+
+.flow-dot {
+  border-color: #FFFFFF;
+}
+
+.bottom-line {
+  background: #70020F;
+  border-top-color: #F4E1E5;
+}
+
+.bl-main,
+.bl-stat {
+  color: #FFFFFF;
+}
+
+.bl-sub {
+  color: #F4E1E5;
+}
+
+.bl-stat {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.25);
+}
+
+.cta-link {
+  background: #FFFFFF;
+  color: #70020F;
+}
+
+.cta-link:hover {
+  background: #F4E1E5;
+  opacity: 1;
+}
+
+.attribution a {
+  color: #70020F;
+}
 </style>
 </head>
 <body>
@@ -923,11 +1025,11 @@ body {
     <span class="bl-stat">🗂 Notion — all operations</span>
     <span class="bl-stat">🌍 5 locations · 0 dropped balls</span>
   </div>
-  <a href="mailto:pa.mferrister@gmail.com?subject=Business OS — Let's talk" class="cta-link">Build this for your team ↗</a>
+  <a href="mailto:mferrister@gmail.com?subject=Business OS — Let's talk" class="cta-link">Build this for your team ↗</a>
 </div>
 
 <div class="attribution">
-  Built by <a href="https://mferrister.github.io">Ferrister Mirembe</a> · Administrative Assistant · Masaka, Uganda · <a href="mailto:pa.mferrister@gmail.com">pa.mferrister@gmail.com</a>
+  Built by <a href="https://mferrister.github.io">Ferrister Mirembe</a> · Administrative & Executive Support·  Uganda · <a href="mailto:mferrister@gmail.com"</a>
 </div>
 
 <script>
