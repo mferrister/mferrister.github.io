@@ -5,7 +5,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta name="theme-color" content="#70020F"/>
-<meta name="description" content="Ferrister Mirembe — sports administration, operations and partnerships, with a focus on African sport, research and business."/>
+<meta name="description" content="Ferrister Mirembe — sports administration, operations and partnerships, with an interest in the business and development of African sport."/>
 <title>Ferrister Mirembe | Sport</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,7 +16,7 @@
 :root {
   --black: #171717;
   --dark: #70020F;
-  --grey: #171717;
+  --grey: #555555;
   --mid-grey: #70020F;
   --light-grey: #E9E9E9;
   --pale-grey: #FEDEE1;
@@ -25,6 +25,7 @@
   --sans: 'Work Sans', Arial, sans-serif;
   --page-width: 900px;
   --pill-radius: 999px;
+  --card-radius: 18px;
 }
 
 * {
@@ -78,13 +79,29 @@ nav {
   gap: 20px;
 }
 
+.nav-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
 .nav-logo {
   font-family: var(--serif);
   font-size: 19px;
   line-height: 1.3;
   color: var(--black);
   text-decoration: none;
-  white-space: nowrap;
+}
+
+.nav-subtitle {
+  color: var(--grey);
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
 }
 
 .nav-links {
@@ -134,20 +151,6 @@ nav {
 .hero {
   padding: clamp(3.5rem, 8vw, 6rem) 0 3.5rem;
   border-bottom: 1px solid var(--light-grey);
-}
-
-.hero-tag {
-  display: inline-flex;
-  align-items: center;
-  margin-bottom: 1.4rem;
-  padding: 6px 14px;
-  background: var(--dark);
-  color: var(--white);
-  border-radius: var(--pill-radius);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
 }
 
 .hero h1 {
@@ -225,16 +228,6 @@ nav {
   color: var(--dark);
 }
 
-.cta-btn.light {
-  background: var(--white);
-  color: var(--black);
-  border-color: var(--white);
-}
-
-.cta-btn.light:hover {
-  background: var(--pale-grey);
-}
-
 .cta-btn.small {
   min-height: 33px;
   padding: 7px 13px;
@@ -309,44 +302,7 @@ nav {
   margin-bottom: 0;
 }
 
-/* PROFESSIONAL FOCUS */
-
-.focus-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
-  margin-top: 1.75rem;
-}
-
-.focus-card {
-  padding: 19px;
-  background: var(--pale-grey);
-  border: 1px solid var(--light-grey);
-  border-radius: 10px;
-}
-
-.focus-number {
-  margin-bottom: 12px;
-  color: var(--dark);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-}
-
-.focus-title {
-  margin-bottom: 7px;
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 1.5;
-}
-
-.focus-desc {
-  color: var(--grey);
-  font-size: 12px;
-  line-height: 1.8;
-}
-
-/* EXPERIENCE AND NETWORKS */
+/* EXPERIENCE AND INDUSTRY INVOLVEMENT */
 
 .network-grid {
   display: grid;
@@ -358,7 +314,7 @@ nav {
   padding: 18px;
   background: var(--pale-grey);
   border: 1px solid var(--light-grey);
-  border-radius: 10px;
+  border-radius: var(--card-radius);
 }
 
 .ni-label {
@@ -387,7 +343,7 @@ nav {
   line-height: 1.4;
 }
 
-/* CERTIFICATIONS */
+/* PROFESSIONAL DEVELOPMENT */
 
 .cert-list {
   display: grid;
@@ -405,7 +361,7 @@ nav {
   padding: 15px;
   background: var(--pale-grey);
   border: 1px solid var(--light-grey);
-  border-radius: 10px;
+  border-radius: var(--card-radius);
 }
 
 .cert-copy {
@@ -441,22 +397,6 @@ nav {
   white-space: nowrap;
 }
 
-.cert-preview {
-  width: 100%;
-  overflow: hidden;
-  border: 1px solid var(--light-grey);
-  border-radius: 7px;
-  background: var(--white);
-}
-
-.cert-preview iframe {
-  display: block;
-  width: 100%;
-  height: 390px;
-  border: 0;
-  background: var(--white);
-}
-
 .cert-open {
   display: inline-flex;
   align-items: center;
@@ -476,98 +416,49 @@ nav {
   background: var(--black);
 }
 
-/* CMD SPORT AFRICA FEATURE */
+/* FEATURED WORK */
 
-.cmd-card {
+.featured-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.featured-card {
+  padding: 20px;
+  border: 1px solid var(--light-grey);
+  border-radius: var(--card-radius);
+  background: var(--light-grey);
+  color: var(--black);
+  transition: border-color 0.2s;
+}
+
+.featured-card:hover {
+  border-color: var(--dark);
+}
+
+.featured-card.lead {
   padding: clamp(1.5rem, 4vw, 2.25rem);
   background: var(--dark);
   color: var(--white);
-  border: 1px solid var(--dark);
-  border-radius: 12px;
-}
-
-.cmd-kicker {
-  display: inline-flex;
-  align-items: center;
-  margin-bottom: 1rem;
-  padding: 6px 14px;
-  border: 1px solid var(--pale-grey);
-  border-radius: var(--pill-radius);
-  color: var(--pale-grey);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-}
-
-.cmd-title {
-  margin-bottom: 0.8rem;
-  font-family: var(--serif);
-  font-size: clamp(27px, 4vw, 36px);
-  line-height: 1.2;
-  font-weight: 400;
-}
-
-.cmd-desc {
-  max-width: 650px;
-  margin-bottom: 1.4rem;
-  color: var(--pale-grey);
-  font-size: 13px;
-  line-height: 1.9;
-  font-weight: 300;
-}
-
-.cmd-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.cmd-card .cmd-btn {
-  background: var(--white);
-  color: var(--dark);
-  border-color: var(--white);
-}
-
-.cmd-card .cmd-btn:hover {
-  background: var(--pale-grey);
-  color: var(--dark);
-  border-color: var(--pale-grey);
-}
-
-.cmd-card .cmd-btn.outline {
-  background: transparent;
-  color: var(--white);
-  border-color: var(--pale-grey);
-}
-
-.cmd-card .cmd-btn.outline:hover {
-  background: var(--black);
-  border-color: var(--white);
-}
-
-/* SELECTED WORK */
-
-.article-list {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.article-item {
-  padding: 20px;
-  border: 1px solid var(--light-grey);
-  border-radius: 10px;
-  background: var(--white);
-  transition: border-color 0.2s, background 0.2s;
-}
-
-.article-item:hover {
   border-color: var(--dark);
-  background: var(--white);
 }
 
-.article-top {
+.featured-card.lead:hover {
+  border-color: var(--black);
+}
+
+.featured-card.blush {
+  background: var(--pale-grey);
+  color: var(--black);
+  border-color: var(--pale-grey);
+}
+
+.featured-card.blush:hover {
+  border-color: var(--dark);
+}
+
+.featured-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -576,7 +467,7 @@ nav {
   margin-bottom: 12px;
 }
 
-.article-tag {
+.featured-tag {
   display: inline-flex;
   align-items: center;
   padding: 6px 14px;
@@ -588,20 +479,20 @@ nav {
   letter-spacing: 0.04em;
 }
 
-.article-date {
+.featured-date {
   color: var(--dark);
   font-size: 11px;
 }
 
-.article-title {
+.featured-title {
   margin-bottom: 8px;
   font-family: var(--serif);
-  font-size: 22px;
+  font-size: 23px;
   line-height: 1.35;
   font-weight: 400;
 }
 
-.article-desc {
+.featured-desc {
   max-width: 730px;
   margin-bottom: 15px;
   color: var(--grey);
@@ -610,52 +501,175 @@ nav {
   font-weight: 300;
 }
 
-.article-item .cta-btn {
+.featured-card.lead .featured-title {
+  font-size: clamp(26px, 4vw, 34px);
+}
+
+.featured-card.lead .featured-desc {
+  color: var(--pale-grey);
+}
+
+.featured-card.lead .featured-tag {
+  background: var(--white);
+  color: var(--dark);
+}
+
+.featured-card.lead .featured-date {
+  color: var(--pale-grey);
+}
+
+.featured-card.lead .cta-btn {
+  background: var(--white);
+  color: var(--dark);
+  border-color: var(--white);
+}
+
+.featured-card.lead .cta-btn:hover {
+  background: var(--pale-grey);
+  border-color: var(--pale-grey);
+}
+
+.featured-card .cta-btn {
   margin-top: 2px;
 }
 
-/* WHAT I FOLLOW */
+.featured-note {
+  margin-top: 12px;
+  color: var(--grey);
+  font-size: 11px;
+  line-height: 1.7;
+}
 
-.sports-grid {
+.featured-card.lead .featured-note {
+  color: var(--pale-grey);
+}
+
+/* WEBINAR SERIES */
+
+.series-list {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 18px 0;
 }
 
-.sport-card {
-  min-width: 0;
-  padding: 17px;
-  background: var(--pale-grey);
-  border: 1px solid var(--light-grey);
-  border-radius: 10px;
+.series-item {
+  padding: 13px 15px;
+  border: 1px solid rgba(112, 2, 15, 0.22);
+  border-radius: 14px;
 }
 
-.sport-emoji {
-  margin-bottom: 12px;
-  font-size: 21px;
-  line-height: 1.3;
+.featured-card.lead .series-item {
+  border-color: rgba(255,255,255,0.35);
 }
 
-.sport-type {
-  margin-bottom: 4px;
+.series-number {
+  display: block;
+  margin-bottom: 5px;
   color: var(--dark);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.08em;
+}
+
+.featured-card.lead .series-number {
+  color: var(--pale-grey);
+}
+
+.series-title {
+  margin-bottom: 4px;
+  color: var(--black);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.featured-card.lead .series-title {
+  color: var(--white);
+}
+
+.series-title a {
+  color: inherit;
+  text-decoration: none;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.series-title a:hover {
+  text-decoration: underline;
+}
+
+.series-date {
+  color: var(--grey);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.featured-card.lead .series-date {
+  color: var(--pale-grey);
+}
+
+/* ATLAS FEATURE */
+
+.atlas-name {
+  margin-bottom: 4px;
+  font-family: var(--serif);
+  font-size: clamp(30px, 5vw, 42px);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1.15;
+}
+
+.atlas-subtitle {
+  margin-bottom: 1rem;
+  color: var(--dark);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
 }
 
-.sport-name {
-  margin-bottom: 4px;
+.atlas-line {
+  width: 55px;
+  height: 3px;
+  margin: 14px 0 18px;
+  background: var(--dark);
+}
+
+/* AREAS OF INTEREST */
+
+.interest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.interest-item {
+  padding: 18px;
+  background: var(--pale-grey);
+  border: 1px solid var(--light-grey);
+  border-radius: var(--card-radius);
+}
+
+.interest-title {
+  margin-bottom: 7px;
   font-size: 14px;
   font-weight: 700;
   line-height: 1.5;
 }
 
-.sport-team {
+.interest-desc {
   color: var(--grey);
   font-size: 12px;
-  line-height: 1.7;
+  line-height: 1.8;
+}
+
+.interest-note {
+  margin-top: 1.5rem;
+  color: var(--grey);
+  font-size: 13px;
+  line-height: 1.85;
+  font-weight: 300;
 }
 
 /* CV */
@@ -668,7 +682,7 @@ nav {
   padding: 22px;
   background: var(--pale-grey);
   border: 1px solid var(--light-grey);
-  border-radius: 10px;
+  border-radius: var(--card-radius);
 }
 
 .cv-copy {
@@ -702,11 +716,10 @@ nav {
   gap: 10px;
   padding: 12px;
   border: 1px solid var(--light-grey);
-  border-radius: 10px;
+  border-radius: var(--card-radius);
   background: var(--pale-grey);
 }
 
-/* Plain icons: no background, box or circle */
 .contact-icon {
   display: inline-flex;
   align-items: center;
@@ -769,52 +782,49 @@ nav {
   outline-offset: 3px;
 }
 
-/* FOOTER */
+/* SHARED FOOTER */
 
-footer {
+.site-footer {
+  max-width: var(--page-width);
+  margin: 0 auto;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
-  padding: 22px clamp(1rem, 5vw, 3rem);
+  justify-content: space-between;
+  gap: 20px;
+  padding: 28px clamp(1rem, 5vw, 2.5rem);
   border-top: 1px solid var(--light-grey);
   color: var(--grey);
   font-size: 11px;
 }
 
-.footer-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 8px 14px;
-  border: 1px solid var(--dark);
-  border-radius: var(--pill-radius);
-  background: var(--dark);
-  color: var(--white);
-  text-decoration: none;
-  font-size: 11px;
-  font-weight: 600;
+.footer-name {
+  color: var(--black);
+  font-weight: 700;
 }
 
-.footer-link:hover {
-  background: var(--black);
-  border-color: var(--black);
+.footer-socials {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.footer-socials a {
+  color: var(--grey);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-socials a:hover {
+  color: var(--dark);
 }
 
 /* RESPONSIVE */
 
 @media (max-width: 650px) {
-  .focus-grid {
+  .network-grid,
+  .interest-grid {
     grid-template-columns: 1fr;
-  }
-
-  .network-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .sports-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .cv-card {
@@ -839,16 +849,16 @@ footer {
     padding: 10px;
   }
 
-  .cert-preview iframe {
-    height: 300px;
-  }
-
   .cert-name {
     font-size: 12px;
   }
 
   .cert-body {
     font-size: 11px;
+  }
+
+  .series-list {
+    grid-template-columns: 1fr;
   }
 
   .contact-label {
@@ -888,15 +898,11 @@ footer {
     padding: 14px;
   }
 
-  .cert-preview iframe {
-    height: 380px;
-  }
-
-  .article-item {
+  .featured-card {
     padding: 16px;
   }
 
-  .article-title {
+  .featured-title {
     font-size: 20px;
   }
 
@@ -914,6 +920,17 @@ footer {
 
   .contact-val a {
     white-space: normal;
+  }
+
+  .site-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+    padding: 24px clamp(1rem, 5vw, 2.5rem);
+  }
+
+  .footer-socials {
+    gap: 18px;
   }
 }
 
@@ -934,99 +951,98 @@ footer {
 <body>
 
 <nav aria-label="Main navigation">
-  <a class="nav-logo" href="index.html">Ferrister Mirembe</a>
+  <a class="nav-brand" href="index.html">
+    <span class="nav-logo">Ferrister Mirembe</span>
+    <span class="nav-subtitle">Business · Sport</span>
+  </a>
+
   <div class="nav-links">
-    <a class="nav-link" href="admin.html">Admin</a>
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="business.html">Business</a>
     <a class="nav-link active" href="sport.html" aria-current="page">Sport</a>
   </div>
 </nav>
 
 <main class="container">
 
-  <!-- INTRODUCTION -->
+  <!-- 1. INTRODUCTION -->
 
-  <header class="hero">
-    <p class="hero-tag">Sport · Administration · Operations</p>
+  <header class="hero" id="introduction">
+    <h1>Sport</h1>
 
-    <h1>Building a career in the business of sport.</h1>
-
-    <p class="hero-sub">My interests span sports administration, operations and partnerships, with a focus on understanding how sporting organisations operate, build relationships and create opportunities across African sport.</p>
+    <p class="hero-sub">
+      My interests span sports administration, operations and partnerships,
+      with a focus on understanding how sporting organisations operate,
+      build relationships and create opportunities across African sport.
+    </p>
 
     <div class="hero-actions">
       <a class="cta-btn" href="#experience">Explore my experience</a>
-      <a class="cta-btn outline" href="#selected-work">View selected work</a>
-      <a class="cta-btn outline" href="Ferrister Mirembe CV Sport Administration and Research.pdf" download>Download sports CV</a>
+      <a class="cta-btn outline" href="#featured-work">View featured work</a>
+      <a class="cta-btn outline"
+         href="Ferrister Mirembe CV Sports Administration and Research.pdf"
+         download>Download sports CV</a>
     </div>
   </header>
 
-  <!-- PROFESSIONAL PROFILE -->
-
-  <section class="section" id="profile">
+  <section class="section">
     <div class="section-heading">
-      <p class="section-label">Professional profile</p>
+      <p class="section-label">Introduction</p>
+      <h2 class="section-title">How I found my way into sport</h2>
     </div>
 
     <div class="about-text">
       <p>
-        My journey into sport began in 2024, around the time Rwanda's bid to host a Formula 1 Grand Prix was announced. It sparked a question: What if East Africa could co-host F1? I wrote about it, and that question opened the door to a wider exploration of sport that is:its business, its inner workings, its possibilities for Africa, and the place I could find for myself within it.
+        My journey into sport began in 2024, around the time Rwanda's bid to
+        host a Formula 1 Grand Prix was announced. It sparked a question:
+        What if East Africa could co-host F1? I wrote about it, and that
+        question opened the door to a wider exploration of sport: its
+        business, its inner workings, its possibilities for Africa and
+        the place I could find for myself within it.
       </p>
 
       <p>
-I am particularly interested in the work that makes sports organisations and events function that is administration, programme coordination, partnerships, stakeholder communication and the systems that support delivery. I am pursuing these interests through volunteering, professional development and opportunities to get involved in the industry. You'll find more of that journey throughout this portfolio.
+        I am particularly interested in the work that makes sports
+        organisations and events function. This includes administration,
+        programme coordination, partnerships, stakeholder communication
+        and the systems that support delivery. I am pursuing these interests
+        through practical involvement, professional development and
+        opportunities to learn from people working across the industry.
       </p>
 
       <p>
-        CMD Sport Africa is where I write my way through sport. It's my blog, a space to unclog my brain, push myself to research beyond what I already know, follow questions that interest me and develop my own perspective on the business and culture of sport, particularly in Africa.
+        CMD Sport Africa is where I write my way through sport. It is my
+        blog and personal sports journal, a space to explore questions
+        that interest me and develop my own perspective on the business
+        and culture of sport, particularly in Africa.
       </p>
 
       <p>
-        Alongside CMD, I volunteer with the Business of Sports Institute Africa (BOS Africa), have participated in the SIGAWomen Global Mentorship Programme, and have completed the International Olympic Committee's Professional Sport Management and Sport Event Management courses.
+        Alongside this, I have been involved with the Business of Sports
+        Institute Africa (BOS Africa), participated in the SIGAWomen Global
+        Mentorship Programme, and completed courses in Professional Sport
+        Management and Sport Event Management through the International
+        Olympic Committee.
       </p>
 
       <p>
-I am open to opportunities in sports administration, operations and partnerships, as well as collaborations with people and organisations interested in building and growing sport in Africa. If something I do resonates with you, I'd be glad to connect.
+        I am open to opportunities in sports administration, operations
+        and partnerships, as well as collaborations with people and
+        organisations interested in building and growing sport in Africa.
       </p>
-    </div>
-
-    <div class="focus-grid">
-      <article class="focus-card">
-        <div class="focus-number">01 / OPERATIONS</div>
-        <h3 class="focus-title">Administration &amp; coordination</h3>
-        <p class="focus-desc">
-          Documentation, scheduling, meeting support, action tracking and the
-          practical systems that help teams work together.
-        </p>
-      </article>
-
-      <article class="focus-card">
-        <div class="focus-number">02 / PARTNERSHIPS</div>
-        <h3 class="focus-title">Relationships &amp; programmes</h3>
-        <p class="focus-desc">
-          Stakeholder communication, outreach, partnership documentation and
-          coordination across people and organisations.
-        </p>
-      </article>
-
-      <article class="focus-card">
-        <div class="focus-number">03 / INDUSTRY KNOWLEDGE</div>
-        <h3 class="focus-title">Research &amp; business of sport</h3>
-        <p class="focus-desc">
-          Independent work examining African sport through commercial,
-          institutional, cultural and governance questions.
-        </p>
-      </article>
     </div>
   </section>
 
-  <!-- EXPERIENCE AND AFFILIATIONS -->
+  <!-- 2. PROFESSIONAL EXPERIENCE & INDUSTRY INVOLVEMENT -->
 
   <section class="section" id="experience">
     <div class="section-heading">
-      <p class="section-label">Experience &amp; affiliations</p>
+      <p class="section-label">Professional experience &amp; industry involvement</p>
       <h2 class="section-title">Learning through practical involvement</h2>
       <p class="section-intro">
-        My work in sport currently combines volunteer coordination support,
-        professional development, mentorship and independent research.
+        My involvement in sport has included volunteer work, mentorship
+        and professional networks. Each has given me a different way
+        to learn about the people, structures and work behind the industry.
       </p>
     </div>
 
@@ -1034,39 +1050,32 @@ I am open to opportunities in sports administration, operations and partnerships
 
       <article class="network-item">
         <h3 class="ni-label">Business of Sports Institute Africa (BOS Africa)</h3>
-        <p class="ni-desc" style="margin-top:10px;">
-          My responsibilities include preparing meeting minutes, documenting
-          partnership discussions, clarifying responsibilities, tracking agreed
-          action points and helping organise information for programme delivery.
-        </p>
-        <span class="ni-meta">Volunteer</span>
-      </article>
-
-      <article class="network-item">
-        <h3 class="ni-label">CMD Sport Africa</h3>
         <p class="ni-desc">
-          A blog and my personal sports journal. The platform gives me space to investigate ideas,
-          publish analysis and speak with people working in the industry.
+          Supported administrative and coordination work, including preparing
+          meeting minutes, documenting partnership discussions, clarifying
+          responsibilities, tracking agreed action points and organising
+          information to support programme delivery.
         </p>
-        <span class="ni-meta">Independent project</span>
+        <span class="ni-meta">Volunteer · Sep–Dec 2026</span>
       </article>
 
       <article class="network-item">
         <h3 class="ni-label">SIGAWomen</h3>
         <p class="ni-desc">
-          Global Mentorship Programme, Sports Governance and Leadership Cohort
-          2026. Participating in a mentorship programme focused on sports
-          governance and leadership, mentored by Andida Bouma.
+          Participated in the Global Mentorship Programme, Sports Governance
+          and Leadership Cohort 2026. The programme provided an opportunity
+          to learn about sports governance and leadership through mentorship
+          with Andida Bouma.
         </p>
-        <span class="ni-meta">2026 cohort</span>
+        <span class="ni-meta">2026 mentorship cohort</span>
       </article>
 
       <article class="network-item">
         <h3 class="ni-label">AWISI Network</h3>
         <p class="ni-desc">
           Part of a network connecting people interested in the development
-          of sport in Africa, creating opportunities to exchange knowledge
-          and build professional relationships.
+          of sport in Africa, creating opportunities to exchange knowledge,
+          share perspectives and build professional relationships.
         </p>
         <span class="ni-meta">Network affiliation</span>
       </article>
@@ -1074,172 +1083,282 @@ I am open to opportunities in sports administration, operations and partnerships
     </div>
   </section>
 
- 
-<!-- CERTIFICATIONS -->
+  <!-- 3. PROFESSIONAL DEVELOPMENT -->
 
-<section class="section" id="development">
-  <div class="section-heading">
-    <p class="section-label">Professional development</p>
-    <h2 class="section-title">Sport management &amp; event operations</h2>
-    <p class="section-intro">
-      Formal learning that complements my practical experience and growing
-      understanding of sports organisations and events.
-    </p>
-  </div>
-
-  <div class="cert-list">
-
-    <article class="cert-item">
-      <div class="cert-copy">
-        <h3 class="cert-name">Professional Sport Management Course</h3>
-        <p class="cert-body">
-          International Olympic Committee (IOC). Learning areas include
-          sport governance, commercial strategy, athlete welfare and the
-          business of international sport.
-        </p>
-      </div>
-
-      <span class="cert-date">Sep 2026</span>
-
-      <a class="cert-open"
-         href="Professional%20Sport%20Management-Certificate.pdf"
-         target="_blank"
-         rel="noopener noreferrer">Open certificate ↗</a>
-    </article>
-
-    <article class="cert-item">
-      <div class="cert-copy">
-        <h3 class="cert-name">Sport Event Management Course</h3>
-        <p class="cert-body">
-          International Olympic Committee (IOC). Learning areas include
-          event planning, operations, logistics, stakeholder management
-          and legacy planning.
-        </p>
-      </div>
-
-      <span class="cert-date">Sep 2026</span>
-
-      <a class="cert-open"
-         href="Sport%20Event%20Management-Certificate.pdf"
-         target="_blank"
-         rel="noopener noreferrer">Open certificate ↗</a>
-    </article>
-
-    <article class="cert-item">
-      <div class="cert-copy">
-        <h3 class="cert-name">SIGAWomen Global Mentorship Programme</h3>
-        <p class="cert-body">
-          Sports Governance and Leadership Cohort 2026, mentored by
-          Andida Bouma.
-        </p>
-      </div>
-      <span class="cert-date">2026</span>
-    </article>
-
-  </div>
-</section>
-
-
-  <!-- CMD SPORT AFRICA -->
-
-  <section class="section" id="cmd-sport-africa">
+  <section class="section" id="development">
     <div class="section-heading">
-      <p class="section-label">Independent research &amp; publishing</p>
-      <h2 class="section-title">CMD Sport Africa</h2>
+      <p class="section-label">Professional development</p>
+      <h2 class="section-title">Building knowledge across the sports industry</h2>
+      <p class="section-intro">
+        Courses and mentorship that complement my practical experience
+        and help me understand different parts of the sports industry.
+      </p>
     </div>
 
-    <div class="cmd-card">
-      <span class="cmd-kicker">Research · Writing · Conversations</span>
+    <div class="cert-list">
 
-      <h3 class="cmd-title">Exploring sport through an African lens</h3>
+      <article class="cert-item">
+        <div class="cert-copy">
+          <h3 class="cert-name">Professional Sport Management Course</h3>
+          <p class="cert-body">
+            International Olympic Committee (IOC). Learning areas include
+            sport governance, commercial strategy, athlete welfare and
+            the business of international sport.
+          </p>
+        </div>
 
-      <p class="cmd-desc">
-        CMD Sport Africa is my independent platform for examining sport,
-        business, culture and institutions from an African perspective.
-        It is part research journal, part publishing project and part
-        opportunity to learn from people working across the industry.
-      </p>
+        <span class="cert-date">Sep 2026</span>
 
-      <p class="cmd-desc">
-        Through articles and conversations, I explore questions about how
-        sport is organised, how commercial value is created, how events
-        affect places and communities, and what opportunities exist for
-        African sports organisations and professionals.
-      </p>
-
-      <div class="cmd-actions">
-        <a class="cmd-btn"
-           href="https://cmdsportafrica.substack.com"
+        <a class="cert-open"
+           href="Professional%20Sport%20Management-Certificate.pdf"
            target="_blank"
-           rel="noopener noreferrer">Read on Substack ↗</a>
+           rel="noopener noreferrer">Open certificate ↗</a>
+      </article>
 
-        <a class="cmd-btn outline"
-           href="https://www.instagram.com/mferrister"
+      <article class="cert-item">
+        <div class="cert-copy">
+          <h3 class="cert-name">Sport Event Management Course</h3>
+          <p class="cert-body">
+            International Olympic Committee (IOC). Learning areas include
+            event planning, operations, logistics, stakeholder management
+            and legacy planning.
+          </p>
+        </div>
+
+        <span class="cert-date">Sep 2026</span>
+
+        <a class="cert-open"
+           href="Sport%20Event%20Management-Certificate.pdf"
            target="_blank"
-           rel="noopener noreferrer">Instagram ↗</a>
-      </div>
+           rel="noopener noreferrer">Open certificate ↗</a>
+      </article>
+
+      <article class="cert-item">
+        <div class="cert-copy">
+          <h3 class="cert-name">Sports Marketing Essentials</h3>
+          <p class="cert-body">
+            Office Sports, in collaboration with Pepsi. Learning focused
+            on the fundamentals of sports marketing.
+          </p>
+        </div>
+
+        <span class="cert-date">Course</span>
+      </article>
+
+      <article class="cert-item">
+        <div class="cert-copy">
+          <h3 class="cert-name">SIGAWomen Global Mentorship Programme</h3>
+          <p class="cert-body">
+            Sports Governance and Leadership Cohort 2026, mentored by
+            Andida Bouma.
+          </p>
+        </div>
+
+        <span class="cert-date">2026</span>
+      </article>
+
     </div>
   </section>
 
-  <!-- SELECTED WORK -->
+  <!-- 4. FEATURED WORK -->
 
-  <section class="section" id="selected-work">
+  <section class="section" id="featured-work">
     <div class="section-heading">
-      <p class="section-label">Selected work</p>
-      <h2 class="section-title">Ideas, research &amp; industry conversations</h2>
+      <p class="section-label">Featured work</p>
+      <h2 class="section-title">Articles, projects &amp; industry conversations</h2>
       <p class="section-intro">
-        A selection of work that shows how I approach questions about sport,
-        commercial relationships and the development of the industry. These
-        are independent projects, not official bids or commissioned research.
+        A selection of writing, independent projects and conversations
+        through which I explore the business, organisation and development
+        of sport, with particular interest in the African sports landscape.
       </p>
     </div>
 
-    <div class="article-list">
+    <div class="featured-list">
 
-      <article class="article-item">
-        <div class="article-top">
-          <span class="article-tag">Regional development · Formula One</span>
-          <span class="article-date">May 2025</span>
+      <!-- F1 ARTICLE -->
+
+      <article class="featured-card lead">
+        <div class="featured-top">
+          <span class="featured-tag">Regional development · Formula One</span>
+          <span class="featured-date">May 2025</span>
         </div>
 
-        <h3 class="article-title">What if East Africa Co-hosted F1?</h3>
+        <h3 class="featured-title">What if East Africa Co-hosted F1?</h3>
 
-        <p class="article-desc">
+        <p class="featured-desc">
           A conceptual exploration of what an East African Formula One
-          Grand Prix could require, examining infrastructure, regional
-          cooperation, economics, politics, logistics and governance.
-          The piece considers the potential of a regional framework
-          rather than treating hosting as a question for one country alone.
+          Grand Prix could require. The article considers infrastructure,
+          regional cooperation, economics, politics, logistics and governance,
+          looking at the possibility of a regional framework rather than
+          treating hosting as a question for one country alone.
         </p>
-
-        <div class="article-top">
-          <span class="article-tag">Illustrative case study</span>
-        </div>
 
         <a class="cta-btn"
            href="https://cmdsportafrica.substack.com/p/the-east-african-formula-1-grand?utm_campaign=post&utm_medium=web"
            target="_blank"
            rel="noopener noreferrer">Read the article ↗</a>
+
+        <p class="featured-note">
+          An independent concept exploring the possibilities and practical
+          considerations of hosting Formula One in East Africa.
+        </p>
       </article>
 
-      <article class="article-item">
-        <div class="article-top">
-          <span class="article-tag">Commercial strategy · Influencer marketing</span>
-          <span class="article-date">Sep 2026</span>
+      <!-- FROM HOSTING TO PARTICIPATION -->
+
+      <article class="featured-card blush">
+        <div class="featured-top">
+          <span class="featured-tag">LinkedIn Live · F1 · African sport</span>
+          <span class="featured-date">January 2027</span>
         </div>
 
-        <h3 class="article-title">Are Influencers Really Valuable to Sports?</h3>
+        <h3 class="featured-title">
+          From Hosting to Participation: Africa's Place in the F1 Ecosystem
+        </h3>
 
-        <p class="article-desc">
+        <p class="featured-desc">
+          A four-part conversation series with ARAMA Consulting, exploring
+          a question that goes beyond hosting a Formula One race:
+          how can Africa also prepare to participate in and contribute
+          to the wider F1 ecosystem?
+        </p>
+
+        <div class="series-list">
+
+          <div class="series-item">
+            <span class="series-number">CONVERSATION 01</span>
+            <h4 class="series-title">
+              <a href="https://lnkd.in/p/dqj6AnQZ"
+                 target="_blank"
+                 rel="noopener noreferrer">Brands and F1 in Africa ↗</a>
+            </h4>
+            <p class="series-date">19 January 2027 · 2:00 PM EAT</p>
+          </div>
+
+          <div class="series-item">
+            <span class="series-number">CONVERSATION 02</span>
+            <h4 class="series-title">
+              <a href="https://lnkd.in/p/dGjh6TqZ"
+                 target="_blank"
+                 rel="noopener noreferrer">Building F1 Culture ↗</a>
+            </h4>
+            <p class="series-date">21 January 2027</p>
+          </div>
+
+          <div class="series-item">
+            <span class="series-number">CONVERSATION 03</span>
+            <h4 class="series-title">
+              <a href="https://lnkd.in/p/dFQN3BNf"
+                 target="_blank"
+                 rel="noopener noreferrer">Beyond Kigali: Regional Readiness for the African Grand Prix ↗</a>
+            </h4>
+            <p class="series-date">26 January 2027</p>
+          </div>
+
+          <div class="series-item">
+            <span class="series-number">CONVERSATION 04</span>
+            <h4 class="series-title">
+              <a href="https://lnkd.in/p/dP5vrWJb"
+                 target="_blank"
+                 rel="noopener noreferrer">Continuity of the Ecosystem After a Race ↗</a>
+            </h4>
+            <p class="series-date">28 January 2027</p>
+          </div>
+
+        </div>
+
+        <p class="featured-desc">
+          The discussions consider commercial partnerships, audience and
+          fan culture, tourism, local business participation and the
+          infrastructure needed to build a lasting place for Africa
+          within the sport.
+        </p>
+
+        <p class="featured-note">
+          A LinkedIn Live series developed in collaboration with
+          ARAMA Consulting.
+        </p>
+      </article>
+
+      <!-- CMD SPORT AFRICA -->
+
+      <article class="featured-card">
+        <div class="featured-top">
+          <span class="featured-tag">Independent platform · Writing · Conversations</span>
+        </div>
+
+        <h3 class="featured-title">CMD Sport Africa</h3>
+
+        <p class="featured-desc">
+          My independent sports platform and personal journal for exploring
+          sport through an African lens. I use it to follow questions,
+          write about ideas and develop my perspective on the industry.
+        </p>
+
+        <p class="featured-desc">
+          The subjects range from the business and commercial side of sport
+          to its culture, institutions, events and the opportunities available
+          to African organisations and professionals.
+        </p>
+
+        <a class="cta-btn"
+           href="https://cmdsportafrica.substack.com"
+           target="_blank"
+           rel="noopener noreferrer">Visit CMD Sport Africa ↗</a>
+
+        <a class="cta-btn outline"
+           href="https://www.instagram.com/mferrister"
+           target="_blank"
+           rel="noopener noreferrer">Instagram ↗</a>
+      </article>
+
+      <!-- ATLAS -->
+
+      <article class="featured-card blush">
+        <div class="featured-top">
+          <span class="featured-tag">Sport development · Data initiative</span>
+          <span class="featured-date">In development</span>
+        </div>
+
+        <h3 class="atlas-name">ATLAS</h3>
+        <p class="atlas-subtitle">African Women in Sport</p>
+        <div class="atlas-line"></div>
+
+        <h4 class="featured-title">Documenting African women's place in sport</h4>
+
+        <p class="featured-desc">
+          ATLAS is an initiative in development that aims to document
+          how African women participate in sport, work within the sports
+          industry and contribute to its growth, both on and off the continent.
+        </p>
+
+        <p class="featured-desc">
+          The initiative will look across different roles in sport,
+          including athletes, coaches, officials, administrators,
+          entrepreneurs and community organisers. Its aim is to build
+          a clearer picture of the people and work that make up
+          African women's involvement in sport.
+        </p>
+
+        <span class="ni-meta">Project in development</span>
+      </article>
+
+      <!-- INFLUENCER MARKETING ARTICLE -->
+
+      <article class="featured-card">
+        <div class="featured-top">
+          <span class="featured-tag">Commercial strategy · Influencer marketing</span>
+          <span class="featured-date">Sep 2026</span>
+        </div>
+
+        <h3 class="featured-title">Are Influencers Really Valuable to Sports?</h3>
+
+        <p class="featured-desc">
           An opinion piece examining the value creators can bring to sport,
           looking beyond visibility to consider meaningful engagement,
           audience relationships and what brands and sports properties
           should expect from influencer partnerships.
         </p>
-
-        <div class="article-top">
-          <span class="article-tag">Commercial perspective</span>
-        </div>
 
         <a class="cta-btn"
            href="https://cmdsportafrica.substack.com/p/are-influencers-really-valuable-to?utm_campaign=post&utm_medium=web"
@@ -1247,25 +1366,23 @@ I am open to opportunities in sports administration, operations and partnerships
            rel="noopener noreferrer">Read the article ↗</a>
       </article>
 
-      <article class="article-item">
-        <div class="article-top">
-          <span class="article-tag">Interviews · Sports media</span>
-          <span class="article-date">Oct 2026</span>
+      <!-- LET'S TALK SPORTS AFRICA -->
+
+      <article class="featured-card blush">
+        <div class="featured-top">
+          <span class="featured-tag">Interviews · Sports media</span>
+          <span class="featured-date">Oct 2026</span>
         </div>
 
-        <h3 class="article-title">Let's Talk Sports Africa — Meet Eya</h3>
+        <h3 class="featured-title">Let's Talk Sports Africa — Meet Eya</h3>
 
-        <p class="article-desc">
+        <p class="featured-desc">
           The first episode of my conversation series introduces Eya Amri,
           a Tunisian marketing business student and founder of LightsOut,
           a media space exploring motorsport, fashion and more. We discuss
           being a motorsport fan, developing a media project and balancing
           creative ambitions with university life.
         </p>
-
-        <div class="article-top">
-          <span class="article-tag">Conversation series · Episode 1</span>
-        </div>
 
         <a class="cta-btn"
            href="https://cmdsportafrica.substack.com/p/lets-talk-sports-africa-meet-eya?utm_campaign=post&utm_medium=web"
@@ -1276,63 +1393,84 @@ I am open to opportunities in sports administration, operations and partnerships
     </div>
   </section>
 
-  <!-- WHAT I FOLLOW -->
+  <!-- 5. AREAS OF INTEREST & FUTURE DEVELOPMENT -->
 
   <section class="section" id="interests">
     <div class="section-heading">
-      <p class="section-label">Beyond the work</p>
-      <h2 class="section-title">What I follow</h2>
+      <p class="section-label">Areas of interest &amp; future development</p>
+      <h2 class="section-title">Where I want to keep learning and contributing</h2>
       <p class="section-intro">
-        The competitions and teams that keep me curious about sport,
-        its audiences and its different business models.
+        The areas below reflect the parts of the sports industry I am
+        interested in understanding more deeply and where I hope to
+        develop practical experience.
       </p>
     </div>
 
-    <div class="sports-grid">
+    <div class="interest-grid">
 
-      <article class="sport-card">
-        <div class="sport-emoji" aria-hidden="true">⚽</div>
-        <p class="sport-type">Football</p>
-        <h3 class="sport-name">Premier League</h3>
-        <p class="sport-team">Liverpool FC</p>
+      <article class="interest-item">
+        <h3 class="interest-title">Sports administration &amp; operations</h3>
+        <p class="interest-desc">
+          How sports organisations are managed, how teams coordinate
+          their work and how effective administrative systems support
+          programmes, competitions and everyday operations.
+        </p>
       </article>
 
-      <article class="sport-card">
-        <div class="sport-emoji" aria-hidden="true">🏀</div>
-        <p class="sport-type">Basketball</p>
-        <h3 class="sport-name">NBA</h3>
-        <p class="sport-team">Boston Celtics</p>
+      <article class="interest-item">
+        <h3 class="interest-title">Events &amp; event development</h3>
+        <p class="interest-desc">
+          The planning and delivery of sporting events, including
+          coordination, logistics, stakeholder relationships, local
+          participation and the longer-term value events can create.
+        </p>
       </article>
 
-      <article class="sport-card">
-        <div class="sport-emoji" aria-hidden="true">🏀</div>
-        <p class="sport-type">Basketball</p>
-        <h3 class="sport-name">WNBA</h3>
-        <p class="sport-team">Las Vegas Aces</p>
+      <article class="interest-item">
+        <h3 class="interest-title">Partnerships &amp; commercial development</h3>
+        <p class="interest-desc">
+          How sports organisations build relationships with brands,
+          sponsors, institutions and other partners, and how these
+          relationships can support sustainable growth.
+        </p>
       </article>
 
-      <article class="sport-card">
-        <div class="sport-emoji" aria-hidden="true">🏎️</div>
-        <p class="sport-type">Motorsport</p>
-        <h3 class="sport-name">Formula One</h3>
-        <p class="sport-team">Scuderia Ferrari</p>
+      <article class="interest-item">
+        <h3 class="interest-title">Sports marketing &amp; communication</h3>
+        <p class="interest-desc">
+          The relationship between sport, audiences, media and brands,
+          including how sporting properties communicate their value
+          and build lasting connections with fans.
+        </p>
       </article>
 
-      <article class="sport-card">
-        <div class="sport-emoji" aria-hidden="true">🏉</div>
-        <p class="sport-type">Rugby</p>
-        <h3 class="sport-name">Rugby Union</h3>
-        <p class="sport-team">Africa and beyond</p>
+      <article class="interest-item">
+        <h3 class="interest-title">Governance &amp; institutional development</h3>
+        <p class="interest-desc">
+          How sporting bodies are structured, how decisions are made
+          and how governance, leadership and accountability influence
+          the development of sport.
+        </p>
       </article>
 
-      <article class="sport-card">
-        <div class="sport-emoji" aria-hidden="true">🎾</div>
-        <p class="sport-type">Tennis</p>
-        <h3 class="sport-name">Grand Slams</h3>
-        <p class="sport-team">Sabalenka · Osaka</p>
+      <article class="interest-item">
+        <h3 class="interest-title">African sport &amp; international opportunities</h3>
+        <p class="interest-desc">
+          The development of sport across the continent, opportunities
+          for African professionals and organisations, and stronger
+          connections with the international sports industry.
+        </p>
       </article>
 
     </div>
+
+    <p class="interest-note">
+      I am particularly interested in opportunities that allow me to
+      contribute to the practical work of sports organisations while
+      continuing to build my understanding of the wider industry.
+      My interests also include Formula One, basketball, football,
+      rugby and tennis.
+    </p>
   </section>
 
   <!-- SPORTS CV -->
@@ -1347,9 +1485,9 @@ I am open to opportunities in sports administration, operations and partnerships
       <div class="cv-copy">
         <h3 class="cv-title">Ferrister Mirembe — Sports CV</h3>
         <p class="cv-desc">
-          A summary of my sports-sector involvement, IOC certifications,
-          BOS Africa volunteer work, SIGAWomen mentorship, CMD Sport Africa
-          and the administrative experience I bring to sports organisations.
+          A summary of my sports-sector involvement, professional
+          development, volunteer experience and the administrative
+          experience I bring to sports organisations.
         </p>
       </div>
 
@@ -1411,20 +1549,23 @@ I am open to opportunities in sports administration, operations and partnerships
         </span>
       </div>
 
-      <div class="contact-row">
-        <span class="contact-icon" aria-hidden="true">⌖</span>
-        <span class="contact-label">Location</span>
-        <span class="contact-val">Uganda · Remote worldwide</span>
-      </div>
-
     </div>
   </section>
 
 </main>
 
-<footer>
-  <span>Ferrister Mirembe · Sport</span>
-  <a class="footer-link" href="index.html">Back to home ↗</a>
+<footer class="site-footer">
+  <span class="footer-name">Business • Sport</span>
+
+  <nav class="footer-socials" aria-label="Social links">
+    <a href="mailto:mferrister@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/ferrister-mirembe-2b4201278/"
+       target="_blank"
+       rel="noopener noreferrer">LinkedIn ↗</a>
+    <a href="https://www.instagram.com/mferrister/"
+       target="_blank"
+       rel="noopener noreferrer">Instagram ↗</a>
+  </nav>
 </footer>
 
 </body>
