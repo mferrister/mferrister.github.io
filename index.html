@@ -1,24 +1,15 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Ferrister Mirembe | Portfolio</title>
-
-  <meta
-    name="description"
-    content="The professional portfolio of Ferrister Mirembe, covering administrative support, executive coordination, operations and sport."
-  >
+  <title>Ferrister Mirembe | Business • Sport</title>
+  <meta name="description" content="Ferrister Mirembe's professional portfolio, exploring business and sport through experience, organisational work, projects and professional development.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -26,20 +17,15 @@
       --white: #ffffff;
       --burgundy: #70020F;
       --grey: #666666;
-      --light-grey: #E9E9E9;
-      --mid-grey: #dedede;
+      --light-grey: rgba(233, 233, 233, 0.58);
       --line: #d8d8d8;
       --heading-font: "Jost", Arial, sans-serif;
       --body-font: "Work Sans", Arial, sans-serif;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
@@ -49,10 +35,7 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
 
     a:focus-visible {
       outline: 2px solid var(--grey);
@@ -101,7 +84,7 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 12px;
+      gap: 8px;
       min-height: 43px;
       padding: 11px 19px;
       border: 1px solid var(--burgundy);
@@ -112,10 +95,7 @@
       font-size: 12px;
       font-weight: 600;
       line-height: 1.2;
-      transition:
-        background 180ms ease,
-        color 180ms ease,
-        border-color 180ms ease;
+      transition: background 180ms ease, color 180ms ease, border-color 180ms ease;
     }
 
     .pill:hover {
@@ -123,52 +103,35 @@
       color: var(--burgundy);
     }
 
-    .pill-outline {
-      border-color: var(--black);
+    .pill[aria-current="page"] {
       background: var(--white);
-      color: var(--black);
+      color: var(--burgundy);
     }
 
-    .pill-outline:hover {
-      background: var(--burgundy);
-      border-color: var(--burgundy);
-      color: var(--white);
-    }
-
-    .pill-arrow {
-      font-size: 15px;
-      line-height: 1;
-    }
-
-    /* Hero */
+    /* Homepage introduction */
 
     .hero {
-      display: block;
-      max-width: 100%;
-      margin: 44px auto 0;
+      margin: 48px auto 0;
+      padding: 12px 0 76px;
     }
 
     .hero-copy {
-      display: grid;
-      grid-template-columns: 0.8fr 1.2fr;
+      display: flex;
+      flex-direction: column;
       align-items: center;
-      gap: clamp(35px, 6vw, 75px);
-      padding: 35px 0 65px;
-      background: transparent;
-      color: var(--black);
-      text-align: left;
+      gap: 24px;
+      text-align: center;
     }
 
     .hero-portrait {
       display: flex;
       align-items: center;
-      justify-content: flex-start;
-      margin-bottom: 0;
+      justify-content: center;
     }
 
     .portrait-frame {
-      width: 190px;
-      height: 190px;
+      width: 210px;
+      height: 210px;
       flex-shrink: 0;
       overflow: hidden;
       border: 2px solid var(--light-grey);
@@ -185,52 +148,29 @@
       object-position: center 5%;
     }
 
-    .hero-text {
-      max-width: 650px;
-    }
-
-    .eyebrow {
-      margin: 0 0 20px;
-      color: var(--grey);
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      line-height: 1.7;
-      text-transform: uppercase;
-    }
+    .hero-text { max-width: 760px; }
 
     .hero h1 {
-      margin: 0 0 22px;
-      color: var(--burgundy);
-      font-family: var(--heading-font);
-      font-size: clamp(52px, 6.6vw, 78px);
-      font-weight: 400;
-      letter-spacing: -2px;
-      line-height: 1;
-    }
-
-    .hero-description {
-      max-width: 520px;
       margin: 0;
-      color: #484848;
-      font-size: 14px;
-      line-height: 1.9;
+      color: var(--black);
+      font-family: var(--heading-font);
+      font-size: clamp(36px, 5vw, 54px);
+      font-weight: 400;
+      letter-spacing: -1.2px;
+      line-height: 1.12;
     }
 
     /* About section */
 
     .about-section {
-      display: block;
       width: 100vw;
       margin-left: calc(50% - 50vw);
-      padding: 85px max(24px, calc((100vw - 1120px) / 2)) 90px;
+      padding: 78px max(24px, calc((100vw - 1120px) / 2)) 82px;
       background: var(--burgundy);
       color: var(--white);
     }
 
-    .about-copy {
-      max-width: 850px;
-    }
+    .about-copy { max-width: 850px; }
 
     .section-label {
       margin: 0 0 22px;
@@ -253,21 +193,27 @@
     }
 
     .about-copy p {
-      margin: 0 0 19px;
+      margin: 0 0 17px;
       color: #F5E9EB;
       font-size: 13px;
       line-height: 2;
     }
 
-    .about-copy p:last-child {
-      margin-bottom: 0;
+    .about-copy p:last-child { margin-bottom: 0; }
+
+    .about-cta {
+      display: inline-block;
+      margin-top: 8px;
+      color: var(--white);
+      font-size: 12px;
+      font-weight: 700;
+      border-bottom: 1px solid rgba(255,255,255,0.8);
+      padding-bottom: 5px;
     }
 
     /* Career pathways */
 
-    .pathways-section {
-      padding: 85px 0 100px;
-    }
+    .pathways-section { padding: 85px 0 100px; }
 
     .pathways-intro {
       display: flex;
@@ -275,6 +221,11 @@
       justify-content: space-between;
       gap: 30px;
       margin-bottom: 35px;
+    }
+
+    .pathways-intro .section-label {
+      margin-bottom: 0;
+      color: var(--burgundy);
     }
 
     .pathways-intro .section-heading {
@@ -305,17 +256,14 @@
       padding: 32px;
       border: 1px solid var(--line);
       border-radius: 18px;
-      background: var(--white);
-      transition:
-        background 180ms ease,
-        border-color 180ms ease,
-        transform 180ms ease;
+      background: var(--light-grey);
+      transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
     }
 
     .pathway-card:hover {
       transform: translateY(-3px);
       border-color: var(--burgundy);
-      background: var(--light-grey);
+      background: rgba(233, 233, 233, 0.82);
     }
 
     .card-number {
@@ -364,58 +312,7 @@
       transform: translateX(4px);
     }
 
-    /* Contact section */
-
-    .contact-section {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 35px;
-      padding: 48px;
-      border-radius: 20px;
-      background-color: #70020F;
-      color: #FFFFFF;
-    }
-
-    .contact-copy {
-      max-width: 490px;
-    }
-
-    .contact-copy .section-label {
-      margin-bottom: 15px;
-      color: #F0DADD;
-    }
-
-    .contact-copy h2 {
-      margin: 0 0 12px;
-      font-family: var(--heading-font);
-      font-size: clamp(30px, 4vw, 42px);
-      font-weight: 400;
-      letter-spacing: -0.7px;
-      line-height: 1.2;
-    }
-
-    .contact-copy p {
-      margin: 0;
-      color: #F5E9EB;
-      font-size: 12px;
-      line-height: 1.9;
-    }
-
-    .contact-section .pill {
-      flex-shrink: 0;
-      border-color: var(--white);
-      background: var(--white);
-      color: var(--burgundy);
-    }
-
-    .contact-section .pill:hover {
-      background: var(--burgundy);
-      border-color: var(--white);
-      color: var(--white);
-    }
-
-    /* Footer */
+    /* Social footer */
 
     .site-footer {
       display: flex;
@@ -425,7 +322,7 @@
       padding: 28px 0;
       border-top: 1px solid var(--line);
       color: var(--grey);
-      font-size: 10px;
+      font-size: 11px;
     }
 
     .footer-name {
@@ -433,35 +330,30 @@
       font-weight: 700;
     }
 
-    .footer-email {
+    .footer-socials {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .footer-socials a {
       transition: color 180ms ease;
     }
 
-    .footer-email:hover {
-      color: var(--burgundy);
-    }
+    .footer-socials a:hover { color: var(--burgundy); }
 
     /* Responsive layout */
 
     @media (max-width: 760px) {
-      .hero-copy {
-        grid-template-columns: 0.65fr 1.35fr;
-        gap: 30px;
-      }
-
-      .portrait-frame {
-        width: 150px;
-        height: 150px;
-      }
+      .hero { padding-bottom: 65px; }
 
       .about-section {
         padding-top: 70px;
         padding-bottom: 70px;
       }
 
-      .pathways-section {
-        padding: 70px 0;
-      }
+      .pathways-section { padding: 70px 0; }
 
       .pathways-intro {
         align-items: flex-start;
@@ -469,29 +361,13 @@
         gap: 15px;
       }
 
-      .pathways-note {
-        max-width: 430px;
-      }
-
-      .pathways-grid {
-        gap: 14px;
-      }
-
-      .pathway-card {
-        padding: 25px;
-      }
-
-      .contact-section {
-        align-items: flex-start;
-        flex-direction: column;
-        padding: 35px;
-      }
+      .pathways-note { max-width: 430px; }
+      .pathways-grid { gap: 14px; }
+      .pathway-card { padding: 25px; }
     }
 
     @media (max-width: 560px) {
-      .page-shell {
-        width: calc(100% - 32px);
-      }
+      .page-shell { width: calc(100% - 32px); }
 
       .site-header {
         align-items: flex-start;
@@ -499,9 +375,7 @@
         padding: 22px 0;
       }
 
-      .brand {
-        font-size: 12px;
-      }
+      .brand { font-size: 12px; }
 
       .brand span {
         font-size: 9px;
@@ -509,93 +383,62 @@
       }
 
       .nav-links {
-        gap: 7px;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+        gap: 6px;
       }
 
       .nav-links .pill {
-        min-height: 37px;
-        padding: 9px 12px;
-        font-size: 11px;
+        min-height: 35px;
+        padding: 8px 10px;
+        font-size: 10px;
       }
 
       .hero {
-        margin-top: 25px;
-      }
-
-      .hero-copy {
-        grid-template-columns: 1fr;
-        gap: 25px;
-        padding: 25px 0 45px;
-      }
-
-      .hero-portrait {
-        justify-content: flex-start;
+        margin-top: 28px;
+        padding: 8px 0 55px;
       }
 
       .portrait-frame {
-        width: 125px;
-        height: 125px;
+        width: 155px;
+        height: 155px;
       }
 
-      .eyebrow {
-        margin-bottom: 17px;
-        font-size: 9px;
-        letter-spacing: 1.5px;
-      }
+      .hero-copy { gap: 20px; }
 
       .hero h1 {
-        font-size: clamp(52px, 15vw, 70px);
+        font-size: clamp(34px, 10vw, 46px);
       }
 
-      .hero-description {
-        font-size: 13px;
-        line-height: 1.85;
-      }
-
-      .about-section {
-        padding: 60px 24px;
-      }
+      .about-section { padding: 60px 24px; }
 
       .about-copy p {
         font-size: 12px;
         line-height: 1.95;
       }
 
-      .pathways-section {
-        padding: 60px 0 70px;
-      }
-
-      .pathways-grid {
-        grid-template-columns: 1fr;
-      }
+      .pathways-section { padding: 60px 0 70px; }
+      .pathways-grid { grid-template-columns: 1fr; }
 
       .pathway-card {
         min-height: 265px;
         padding: 27px;
       }
 
-      .card-number {
-        margin-bottom: 28px;
-      }
-
-      .contact-section {
-        gap: 25px;
-        padding: 30px 25px;
-        border-radius: 17px;
-      }
+      .card-number { margin-bottom: 28px; }
 
       .site-footer {
         align-items: flex-start;
         flex-direction: column;
-        gap: 10px;
+        gap: 14px;
         padding: 24px 0;
       }
+
+      .footer-socials { gap: 18px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
+      html { scroll-behavior: auto; }
 
       *,
       *::before,
@@ -612,46 +455,29 @@
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Ferrister Mirembe home">
         Ferrister Mirembe
-        <span>Professional Portfolio</span>
+        <span>Business • Sport</span>
       </a>
 
       <nav class="nav-links" aria-label="Main navigation">
-        <a class="pill pill-outline" href="admin.html">
-          Admin
-          <span class="pill-arrow" aria-hidden="true">↗</span>
-        </a>
-
-        <a class="pill" href="sport.html">
-          Sport
-          <span class="pill-arrow" aria-hidden="true">↗</span>
-        </a>
+        <a class="pill" href="index.html" aria-current="page">Home</a>
+        <a class="pill" href="business.html">Business</a>
+        <a class="pill" href="sport.html">Sport</a>
       </nav>
     </header>
 
     <main>
+
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
 
           <div class="hero-portrait">
             <div class="portrait-frame">
-              <img
-                src="ferrister_photo.jpg"
-                alt="Ferrister Mirembe"
-              >
+              <img src="ferrister_photo.jpg" alt="Ferrister Mirembe">
             </div>
           </div>
 
           <div class="hero-text">
-            <p class="eyebrow">Administration · Sport · Operations</p>
-
-            <h1 id="hero-title">Ferrister<br>Mirembe.</h1>
-
-            <p class="hero-description">
-              Based in Uganda, I work across administrative support,
-              executive coordination and operations. Alongside this work,
-              I am building a career in sport, exploring the business,
-              people and systems shaping the industry.
-            </p>
+            <h1 id="hero-title">Welcome to my professional corner</h1>
           </div>
 
         </div>
@@ -659,26 +485,40 @@
 
       <section class="about-section" aria-labelledby="about-title">
         <div class="about-copy">
+
           <p class="section-label">01 / About</p>
 
           <h2 class="section-heading" id="about-title">
-            Supporting the work. Understanding the bigger picture.
+            A little about me.
           </h2>
 
           <p>
-            Based in Uganda, I work across administrative support, executive coordination, communications and operations. I help leaders and teams manage priorities, organise complex workloads, coordinate people and information, and keep important work moving.
+            Hello, I am Ferrister Mirembe, a growing professional making a deliberate career transition towards business and sport.
           </p>
 
           <p>
-            Alongside my administrative career, I am building a career in sport, with interests in sports administration, operations, partnerships and communications. Both paths reflect my interest in how organisations work, how relationships are built, and how systems and decisions translate ideas and ambitions into meaningful work. 
-
-I invite you to explore my work in either field and connect around opportunities for collaboration.
+            Though my academic background is in Social Work and Social Administration, my professional experience has taken me across different organisational settings, including schools, NGOs and other institutions. Working in these environments has provided opportunities to contribute to administration, organisational support and communications, while engaging with different people and stakeholders. These experiences have helped shape my understanding of how organisations work and continue to inform my professional interests.
           </p>
+
+          <p>
+            These experiences now provide a foundation for the next stage of my professional journey. By leveraging what I have learned and continuing to develop my knowledge and capabilities, the focus is on building a career across business and sport. This includes understanding how businesses and organisations operate, how they grow, how partnerships are developed and how sport creates opportunities for people, businesses and communities.
+          </p>
+
+          <p>
+            It is an ongoing journey of learning, professional development and practical experience, with plenty more to explore and contribute along the way.
+          </p>
+
+          <p>
+            Whether through employment, professional opportunities or collaborations, I welcome the chance to learn, contribute and work with others whose interests align with this direction. Feel free to explore the different sections of this website to learn more about my experience, interests and projects, and get in touch if there is an opportunity to connect.
+          </p>
+
         </div>
       </section>
 
       <section class="pathways-section" aria-labelledby="pathways-title">
+
         <div class="pathways-intro">
+
           <div>
             <p class="section-label">02 / Explore my work</p>
 
@@ -688,80 +528,71 @@ I invite you to explore my work in either field and connect around opportunities
           </div>
 
           <p class="pathways-note">
-            Explore each area to learn more about my experience,
-            capabilities, interests and current work.
+            Explore each area to learn more about my experience, capabilities, interests and current work.
           </p>
+
         </div>
 
         <div class="pathways-grid">
 
-          <a class="pathway-card" href="admin.html">
-            <span class="card-number">01 — ADMINISTRATION</span>
+          <a class="pathway-card" href="business.html">
 
-            <h3>Administrative &amp;<br>Executive Support</h3>
+            <span class="card-number">01 — BUSINESS</span>
+
+            <h3>Business &amp;<br>Organisational Operations</h3>
 
             <p>
-              Executive assistance, administrative coordination,
-              organisation and operational support that help leaders
-              and teams work effectively.
+              Exploring how businesses and organisations operate, grow and create value, with interests in executive support, organisational management, operations, partnerships and strategy.
             </p>
 
             <span class="card-link">
               Explore this pathway
               <span aria-hidden="true">↗</span>
             </span>
+
           </a>
 
           <a class="pathway-card" href="sport.html">
+
             <span class="card-number">02 — SPORT</span>
 
             <h3>Sport, Business<br>&amp; Operations</h3>
 
             <p>
-              An evolving portfolio exploring sports administration,
-              comms, partnerships and the business of sport
-              through work experiences, writing and practical projects.
+              An evolving portfolio exploring sports administration, comms, partnerships and the business of sport through work experiences, writing and practical projects.
             </p>
 
             <span class="card-link">
               Explore this pathway
               <span aria-hidden="true">↗</span>
             </span>
+
           </a>
 
         </div>
       </section>
 
-      <section class="contact-section" aria-labelledby="contact-title">
-        <div class="contact-copy">
-          <p class="section-label">03 / Get in touch</p>
-
-          <h2 id="contact-title">Let's start a conversation.</h2>
-
-          <p>
-            For opportunities, collaboration or professional enquiries,
-            you are welcome to reach out by email.
-          </p>
-        </div>
-
-        <a
-          class="pill"
-          href="mailto:mferrister@gmail.com"
-        >
-          Get in touch
-          <span class="pill-arrow" aria-hidden="true">↗</span>
-        </a>
-      </section>
     </main>
 
     <footer class="site-footer">
-      <span class="footer-name">Ferrister Mirembe</span>
 
-      <span>Administration · Sport · Operations</span>
+      <span class="footer-name">Business • Sport</span>
 
-      <a class="footer-email" href="mailto:mferrister@gmail.com">
-        mferrister@gmail.com
-      </a>
+      <nav class="footer-socials" aria-label="Social links">
+
+        <a href="mailto:mferrister@gmail.com">Email</a>
+
+        <a href="https://www.linkedin.com/in/ferrister-mirembe-2b4201278/"
+           target="_blank" rel="noopener noreferrer">
+          LinkedIn ↗
+        </a>
+
+        <a href="https://www.instagram.com/mferrister/"
+           target="_blank" rel="noopener noreferrer">
+          Instagram ↗
+        </a>
+
+      </nav>
     </footer>
 
   </div>
