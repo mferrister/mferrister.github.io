@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#70020F">
+<meta name="description" content="Ferrister Mirembe's professional portfolio across business and organisational functions, including administration, executive support, operations and coordination.">
+<title>Ferrister Mirembe | Business &amp; Organisational Operations</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --black: #171717;
+  --text: #333333;
+  --muted: #666666;
+  --border: #E5E5E5;
+  --surface: #F2F2F2;
+  --white: #FFFFFF;
+  --accent: #70020F;
+  --radius: 12px;
+  --pill: 999px;
+  --page-width: 900px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 82px; }
+body {
+  font-family: 'Work Sans', sans-serif;
+  background: var(--white);
+  color: var(--black);
+  font-size: 15px;
+  line-height: 1.7;
+}
+h1,h2,h3,h4 { font-family: 'Jost', sans-serif; }
+a { color: inherit; }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+nav {
+  position: sticky; top: 0; z-index: 100;
+  min-height: 68px; padding: 9px clamp(1rem,5vw,3rem);
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; background: rgba(255,255,255,.97);
+  backdrop-filter: blur(10px); border-bottom: 1px solid var(--border);
+}
+.nav-brand { display: flex; flex-direction: column; text-decoration: none; line-height: 1.25; }
+.nav-logo { font-family: 'Jost',sans-serif; font-size: 18px; font-weight: 500; }
+.nav-subtitle { font-size: 10px; letter-spacing: .12em; color: var(--muted); margin-top: 3px; }
+.nav-links { display: flex; align-items: center; gap: 5px; }
+.nav-link {
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 13px; text-decoration: none; color: var(--text);
+  padding: 7px 15px; border-radius: var(--pill); border: 1px solid transparent;
+  transition: background .2s,color .2s;
+}
+.nav-link:hover { background: var(--surface); }
+.nav-link.active { background: var(--accent); color: var(--white); }
+.container { width: min(100% - 40px,var(--page-width)); margin: 0 auto; }
+.hero { padding: clamp(3.2rem,8vw,5.5rem) 0 3rem; border-bottom: 1px solid var(--border); }
+.hero-tag,.section-label {
+  display: inline-flex; align-items: center; padding: 5px 14px;
+  margin-bottom: 13px; border-radius: var(--pill); background: var(--accent);
+  color: var(--white); font-size: 10px; font-weight: 500;
+  letter-spacing: .09em; text-transform: uppercase;
+}
+.hero h1 {
+  font-size: clamp(38px,6vw,60px); line-height: 1.08; font-weight: 400;
+  letter-spacing: -.025em; margin-bottom: 1rem;
+}
+.hero-sub,.hero-detail {
+  max-width: 690px; font-size: 14px; color: var(--text);
+  line-height: 1.85; font-weight: 300;
+}
+.hero-sub { margin-bottom: 1rem; }
+.section { padding: 3rem 0; border-bottom: 1px solid var(--border); }
+.section:last-child { border-bottom: none; }
+.section-heading { margin-bottom: 1.5rem; }
+.section-title { font-size: clamp(25px,4vw,34px); line-height: 1.25; font-weight: 400; margin-bottom: 8px; }
+.section-intro { max-width: 700px; color: var(--text); font-size: 14px; line-height: 1.85; font-weight: 300; }
+.about-text { max-width: 760px; color: var(--text); font-size: 14px; line-height: 1.95; font-weight: 300; }
+.about-text p + p { margin-top: 1rem; }
+.profile-close { font-weight: 500; color: var(--black); }
+.subsection-title { font-size: 22px; font-weight: 400; margin: 2rem 0 .75rem; }
+.tag-list { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+.tag {
+  display: inline-flex; align-items: center; padding: 5px 10px;
+  border: 1px solid var(--border); border-radius: var(--pill);
+  background: var(--surface); color: var(--text); font-size: 11px;
+}
+.accordion-list { display: flex; flex-direction: column; gap: 8px; }
+.accordion {
+  border: 1px solid var(--border); border-radius: 9px; background: var(--surface);
+  overflow: hidden;
+}
+.accordion summary {
+  list-style: none; cursor: pointer; display: grid;
+  grid-template-columns: minmax(0,1fr) 20px; align-items: center; gap: 12px;
+  padding: 12px 15px; min-height: 54px;
+}
+.accordion summary::-webkit-details-marker { display: none; }
+.accordion summary::after {
+  content: "+"; display: flex; align-items: center; justify-content: center;
+  width: 20px; height: 20px; border-radius: 50%; color: var(--accent);
+  font-size: 18px; font-weight: 400; line-height: 1;
+}
+.accordion[open] summary::after { content: "−"; }
+.accordion-heading { min-width: 0; }
+.accordion-title { font-size: 14px; font-weight: 600; line-height: 1.45; }
+.accordion-summary {
+  color: var(--muted); font-size: 12px; line-height: 1.55; font-weight: 300; margin-top: 3px;
+}
+.accordion-content {
+  padding: 2px 16px 16px; border-top: 1px solid var(--border);
+  background: rgba(255,255,255,.65);
+}
+.accordion-content p {
+  color: var(--text); font-size: 13px; line-height: 1.8; font-weight: 300; margin-top: 11px;
+}
+.accordion-content p:first-child { margin-top: 12px; }
+.accordion-content ul { margin: 9px 0 0 18px; color: var(--text); }
+.accordion-content li { font-size: 12px; line-height: 1.8; font-weight: 300; padding: 2px 0; }
+.entry-meta { color: var(--muted); font-size: 11px; margin-top: 4px; }
+.entry-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.text-link,.cta-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  max-width: 100%; padding: 8px 14px; border: 1px solid var(--accent);
+  border-radius: var(--pill); background: var(--accent); color: var(--white);
+  text-decoration: none; font-size: 11px; font-weight: 500; line-height: 1.5;
+  overflow-wrap: anywhere; transition: transform .2s,background .2s;
+}
+.text-link:hover,.cta-btn:hover { transform: translateY(-1px); }
+.cta-btn { padding: 10px 20px; font-size: 12px; }
+.cta-btn.outline { background: var(--white); color: var(--accent); }
+.button-row { display: flex; flex-wrap: wrap; gap: 9px; align-items: center; margin-top: 1.25rem; }
+.work-note {
+  margin-top: 14px; padding: 12px 14px; border-left: 2px solid var(--accent);
+  background: var(--surface); color: var(--text); font-size: 12px; line-height: 1.75;
+}
+.system-images { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin: 1rem 0; }
+.system-images .image-preview { width: 100%; margin-top: 6px; }
+.image-preview { width: min(100%,520px); height: auto; display: block; margin-top: 12px; border: 1px solid var(--border); border-radius: 8px; }
+.image-caption { color: var(--muted); font-size: 11px; font-style: italic; margin-top: 6px; }
+.testimonial-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.testimonial { display: flex; flex-direction: column; padding: 1.4rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--white); }
+.quote-mark { font-family: 'Jost',sans-serif; font-size: 38px; color: var(--accent); line-height: 1; margin-bottom: 7px; }
+.quote-text { flex: 1; color: var(--text); font-size: 13px; line-height: 1.85; font-weight: 300; font-style: italic; margin-bottom: 1.2rem; }
+.quote-author { padding-top: 12px; border-top: 1px solid var(--border); }
+.author-name { font-size: 12px; font-weight: 600; }
+.author-role { font-size: 11px; line-height: 1.5; color: var(--muted); margin-top: 2px; }
+.open-areas { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 1.25rem; }
+.open-area {
+  padding: 7px 11px; border: 1px solid var(--border); border-radius: var(--pill);
+  background: var(--surface); color: var(--text); font-size: 12px;
+}
+.contact-intro { max-width: 680px; color: var(--text); font-size: 14px; line-height: 1.85; font-weight: 300; }
+footer {
+  border-top: 1px solid var(--border); padding: 1.5rem clamp(1rem,5vw,3rem);
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 11px;
+}
+footer a {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 7px 13px; border: 1px solid var(--accent); border-radius: var(--pill);
+  background: var(--accent); color: var(--white); text-decoration: none; font-weight: 500;
+}
+@media (max-width:650px) {
+  .container { width: min(100% - 32px,var(--page-width)); }
+  .testimonial-grid { grid-template-columns: 1fr; }
+  .system-images { grid-template-columns: 1fr; }
+  .system-images .image-preview { max-height: 360px; object-fit: contain; object-position: left top; }
+  .section { padding: 2.5rem 0; }
+  .hero { padding-top: 3.25rem; }
+}
+@media (max-width:380px) {
+  .nav-logo { font-size: 16px; }
+  .nav-link { padding: 7px 10px; font-size: 12px; }
+  .hero h1 { font-size: 35px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+  *,*::before,*::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
+</style>
+</head>
+
+<body>
+<nav aria-label="Main navigation">
+  <a class="nav-brand" href="index.html">
+    <span class="nav-logo">Ferrister Mirembe</span>
+    <span class="nav-subtitle">BUSINESS • SPORT</span>
+  </a>
+  <div class="nav-links">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link active" href="business.html" aria-current="page">Business</a>
+    <a class="nav-link" href="sport.html">Sport</a>
+  </div>
+</nav>
+
+<main class="container">
+  <!-- 01. INTRODUCTION -->
+  <header class="hero" id="top">
+    <p class="hero-tag">Business &amp; Organisational Operations</p>
+    <h1>Business &amp; Organisational Operations</h1>
+    <p class="hero-sub">A growing professional portfolio documenting my experience, developing capabilities and interests across business and organisational functions.</p>
+    <p class="hero-detail">From administration and executive support to organisational management, operations, partnerships and strategy, this page brings together the work, learning and experiences shaping my professional direction.</p>
+  </header>
+
+  <!-- 02. PROFESSIONAL PROFILE -->
+  <section class="section" id="professional-profile">
+    <div class="section-heading">
+      <span class="section-label">02 · Professional profile</span>
+      <h2 class="section-title">My professional journey</h2>
+    </div>
+    <div class="about-text">
+      <p>I began my working journey in 2018, at the age of 18, as an Administrative Assistant. Looking back, I sometimes think that if I had understood the different career paths available to me then, I might have pursued Business much earlier. However, at the time, my interests were firmly rooted in Social Work, a field I genuinely loved and wanted to be part of. That interest also informed my academic journey in Social Work and Social Administration.</p>
+
+      <p>Interestingly, much of my professional experience since then has taken me beyond traditional social work practice. Even in organisations working within social development spaces, I found myself engaging with different aspects of business. This included business training programmes, supporting people's understanding of basic financial concepts, contributing to organisational activities and exploring small projects with friends. These experiences exposed me to the many ways business principles appear in everyday work, even in settings where business is not the primary focus.</p>
+
+      <p>Over the years, I began to see a connection between my administrative experience and a much wider interest in how businesses and organisations function. Administration became the foundation from which I could better understand organisational processes, coordination, management and the work involved in keeping activities moving.</p>
+
+      <p>Now, I am deliberately focusing on building a career in Business, starting with the area I know best: administration. My intention is to build on that experience, deepen my understanding of the wider business environment and continue developing in areas such as executive support, organisational management, operations, strategy and partnerships. There is still a great deal to learn, but this is a direction I am choosing with greater clarity and purpose.</p>
+    </div>
+  </section>
+
+  <!-- 03. PROFESSIONAL EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="section-heading">
+      <span class="section-label">03 · Professional experience</span>
+      <h2 class="section-title">Work and responsibilities</h2>
+      <p class="section-intro">My experience has taken me across school administration, organisational support, communications, community operations and programme coordination. Select an entry to read more about the role and responsibilities.</p>
+    </div>
+
+    <div class="accordion-list">
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Wajabu Christian Junior Primary School</div>
+            <div class="accordion-summary">Part-time Administrative Assistant · 2026–Present</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <p class="entry-meta">School administration · Supporting the school's directors</p>
+          <p>Support the school's day-to-day administration, helping keep records, communication, scheduling and routine operational activities organised.</p>
+          <ul>
+            <li>Coordinate correspondence, parent communication, admissions records, scheduling and communication with teachers, staff, officials and suppliers.</li>
+            <li>Prepare leadership and departmental meeting agendas, document discussions and track agreed actions. Agendas are shared ahead of meetings and minutes are prepared by the following morning.</li>
+            <li>Developed a term activity calendar to organise school activities and improve communication across the school community.</li>
+            <li>Introduced an inventory tracking system that continues to be used by the school.</li>
+            <li>Maintain student fee, bursary and payroll records, supporting accurate record-keeping and routine financial administration.</li>
+            <li>Developed a linked, multi-sheet financial workbook covering student fees, payroll, inventory, expenditure and year summaries.</li>
+            <li>Support school activities and external engagements, including transport coordination for a mathematics competition and a school tour.</li>
+          </ul>
+          <div class="entry-links">
+            <span class="tag">School administration</span><span class="tag">Financial records</span><span class="tag">Systems</span>
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Business of Sports Institute Africa (BOS Africa)</div>
+            <div class="accordion-summary">Part-time Administrative Volunteer · September 2026–Present</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <p class="entry-meta">Remote · Sports business education and programme coordination</p>
+          <p>Provide administrative and coordination support to the team and Uganda Country Representative, contributing to internal organisation, programme activities and stakeholder communication.</p>
+          <ul>
+            <li>Maintain a central tracker of tasks, priorities, deadlines and pending decisions to support team follow-through.</li>
+            <li>Prepare meeting agendas, minutes, action lists, business documents, presentations and recurring reports.</li>
+            <li>Draft standard operating procedures and supporting documents for internal use.</li>
+            <li>Support communication and coordination across two partnerships, including stakeholder correspondence, documentation and follow-ups.</li>
+            <li>Assist with speaker and partner outreach, event administration, guest communication and registration coordination for programme activities, including KINETIC.</li>
+            <li>Support the development and organisation of contact records relating to sports bodies, federations and universities.</li>
+          </ul>
+          <div class="entry-links">
+            <a class="text-link" href="https://bosinstitute.com/" target="_blank" rel="noopener noreferrer">BOS Africa website ↗</a>
+            <a class="text-link" href="https://www.linkedin.com/company/business-of-sports-institute-africa/" target="_blank" rel="noopener noreferrer">BOS Africa on LinkedIn ↗</a>
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Legisco Uganda</div>
+            <div class="accordion-summary">Community Field Operations and Reporting · August–December 2025</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <p class="entry-meta">Community operations · Reporting and organisational documentation</p>
+          <p>Contributed to community field operations and reporting in a developing organisational environment.</p>
+          <ul>
+            <li>Developed departmental policies, procedures and supporting documentation to help establish clearer ways of working.</li>
+            <li>Coordinated information between community teams, NGO partners and project leadership.</li>
+            <li>Consolidated field updates into operational reports and supported the tracking of project deliverables.</li>
+            <li>Prepared departmental documents to support project monitoring, internal coordination and decision-making.</li>
+          </ul>
+          <p>Some organisational materials are not included in this portfolio because they are not available for public sharing.</p>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">My Shepherd Ministries</div>
+            <div class="accordion-summary">Remote Administrative Assistant and Communications Manager · February–December 2025</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <p class="entry-meta">Remote · Administrative support and communications</p>
+          <p>Provided administrative and communications support to a director building and managing two organisations.</p>
+          <ul>
+            <li>Supported correspondence, scheduling, stakeholder communication and programme coordination.</li>
+            <li>Organised shared Google Drive folders and documents, helping establish more structured filing and correspondence workflows.</li>
+            <li>Prepared standard operating procedures, templates and supporting administrative documents.</li>
+            <li>Introduced meeting documentation and action tracking to help keep discussions and agreed tasks organised.</li>
+            <li>Drafted newsletters, programme reports, funder documents and partner correspondence.</li>
+            <li>Created communication materials, including social media graphics and written content.</li>
+          </ul>
+          <div class="entry-links">
+            <a class="text-link" href="https://www.instagram.com/myshepherdministryug/" target="_blank" rel="noopener noreferrer">My Shepherd Ministries on Instagram ↗</a>
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Savannah Women's Health Africa</div>
+            <div class="accordion-summary">Remote Administrative and Communications Support · February–July 2025</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <p class="entry-meta">Remote · Organisational planning and communications</p>
+          <p>Supported organisational planning and communications, working with a UK-based co-founder and a team in Uganda.</p>
+          <ul>
+            <li>Helped translate programme workplans into structured documents for funders and partners.</li>
+            <li>Supported communication and coordination across the organisation's different working locations.</li>
+            <li>Wrote, designed and produced the organisation's three-month impact newsletter, Issue 2, published in July 2025.</li>
+          </ul>
+          <p>The newsletter is included in the Selected Work &amp; Evidence section, where it can be viewed publicly.</p>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Frauen Initiative Uganda</div>
+            <div class="accordion-summary">Associate Team Lead, Therapy Department · June 2020–August 2022</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <p class="entry-meta">Department coordination · Documentation and programme support</p>
+          <p>Worked with a youth-led organisation and served as a focal person and co-lead within the Therapy Department.</p>
+          <ul>
+            <li>Supported the coordination of departmental activities, team logistics and case documentation.</li>
+            <li>Helped develop departmental documentation and procedures to support consistent work.</li>
+            <li>Prepared reports and presentations for donor and programme review sessions.</li>
+            <li>Contributed to grant proposal writing and programme documentation, including work connected to a French Embassy-funded project.</li>
+            <li>Worked within an intergenerational programme involving collaboration across 12 Ugandan organisations.</li>
+          </ul>
+          <div class="entry-links">
+            <a class="text-link" href="https://fraueninitiativeuganda.org/" target="_blank" rel="noopener noreferrer">Frauen Initiative Uganda website ↗</a>
+            <a class="text-link" href="https://www.linkedin.com/company/frauen-initiative-uganda/" target="_blank" rel="noopener noreferrer">Frauen Initiative Uganda on LinkedIn ↗</a>
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Another Hope Children's Ministries</div>
+            <div class="accordion-summary">Volunteer Administrative Assistant · March–August 2018</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <p class="entry-meta">First professional role · Administrative and programme support</p>
+          <p>My first professional role, supporting the organisation's administrative and day-to-day activities.</p>
+          <ul>
+            <li>Provided administrative assistance to executive staff and supported routine office activities.</li>
+            <li>Maintained petty cash records and supported basic financial documentation.</li>
+            <li>Assisted with travel logistics, vehicle maintenance coordination and volunteer organisation.</li>
+            <li>Supported the organisation and maintenance of programme records.</li>
+          </ul>
+          <div class="entry-links">
+            <a class="text-link" href="https://anotherhope.org/" target="_blank" rel="noopener noreferrer">Another Hope website ↗</a>
+            <a class="text-link" href="https://ug.linkedin.com/company/another-hope-children-s-ministries" target="_blank" rel="noopener noreferrer">Another Hope on LinkedIn ↗</a>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 04. SELECTED WORK & EVIDENCE -->
+  <section class="section" id="selected-work">
+    <div class="section-heading">
+      <span class="section-label">04 · Selected work &amp; evidence</span>
+      <h2 class="section-title">Selected Work &amp; Evidence</h2>
+      <p class="section-intro">This section brings together examples of administrative, organisational and communications work completed across different professional settings. It highlights practical contributions, the systems and documents developed, and the processes supported along the way.</p>
+      <p class="section-intro" style="margin-top:10px;">Some examples include materials that can be shared publicly. Where organisational permission or confidentiality does not allow original work to be displayed, the material is not reproduced here.</p>
+    </div>
+
+    <div class="accordion-list">
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">School Financial Administration Workbook</div>
+            <div class="accordion-summary">A linked Excel workbook for school financial and administrative records.</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <div class="tag-list"><span class="tag">Administration</span><span class="tag">Financial records</span><span class="tag">Excel</span></div>
+          <p>A multi-sheet workbook developed to connect routine school financial and administrative records. It includes student fee tracking, term registers, payroll linked to staff records, inventory, expenditure logging and an automatically populated year summary.</p>
+          <p>The workbook demonstrates how connected spreadsheets can support record-keeping and give administrators a clearer view of routine activities.</p>
+          <div class="entry-links"><a class="text-link" href="#financial-system">Explore the workbook case study ↓</a></div>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">SWHA Three-Month Impact Newsletter</div>
+            <div class="accordion-summary">Writing, layout and production of Issue 2, July 2025.</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <div class="tag-list"><span class="tag">Communications</span><span class="tag">Publication</span></div>
+          <p>Worked on the writing, design and production of Savannah Women's Health Africa's three-month impact newsletter, bringing programme updates and organisational information together in a publication for readers and stakeholders.</p>
+          <div class="entry-links"><a class="text-link" href="SWHA_Newsletter_Ferrister_Mirembe.pdf" target="_blank" rel="noopener noreferrer">Read the newsletter ↗</a></div>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">My Shepherd Ministries Communications</div>
+            <div class="accordion-summary">Social media graphics, written content and organisational communication materials.</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <div class="tag-list"><span class="tag">Communications</span><span class="tag">Content development</span></div>
+          <p>Prepared graphics and written content for the organisation's social media channels. The links below lead to the organisation's public profile and selected posts.</p>
+          <div class="entry-links">
+            <a class="text-link" href="https://www.instagram.com/myshepherdministryug/" target="_blank" rel="noopener noreferrer">Organisation profile ↗</a>
+            <a class="text-link" href="https://www.instagram.com/p/DOaO-ftDKow/" target="_blank" rel="noopener noreferrer">Post 1 ↗</a>
+            <a class="text-link" href="https://www.instagram.com/p/DMFAgk2Iwhq/" target="_blank" rel="noopener noreferrer">Post 2 ↗</a>
+            <a class="text-link" href="https://www.instagram.com/p/DL1pnmlsWhc/" target="_blank" rel="noopener noreferrer">Post 3 ↗</a>
+            <a class="text-link" href="https://www.instagram.com/p/DHSbnvGol7W/" target="_blank" rel="noopener noreferrer">Post 4 ↗</a>
+            <a class="text-link" href="https://www.instagram.com/p/DLO0xtJIRLV/" target="_blank" rel="noopener noreferrer">Post 5 ↗</a>
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Email Label and Folder System</div>
+            <div class="accordion-summary">An independent demonstration of inbox organisation and correspondence management.</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <div class="tag-list"><span class="tag">Administration</span><span class="tag">Demonstration</span></div>
+          <p>A structured Gmail label and folder system designed to organise multiple communication streams. It demonstrates inbox triage, categorisation and correspondence management relevant to administrative and executive support.</p>
+          <img class="image-preview" src="email_inbox_sample.png" alt="Example of an organised Gmail inbox" loading="lazy">
+          <p class="image-caption">Personal inbox shown for demonstration.</p>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Executive Calendar System</div>
+            <div class="accordion-summary">An interactive demonstration of calendar management and meeting coordination.</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <div class="tag-list"><span class="tag">Coordination</span><span class="tag">Demonstration</span></div>
+          <p>An interactive demonstration exploring calendar management, meeting coordination and action-item tracking for a busy executive.</p>
+          <div class="entry-links"><a class="text-link" href="calendar.html" target="_blank" rel="noopener noreferrer">Explore calendar demonstration ↗</a></div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 05. CASE STUDIES & PROJECTS -->
+  <section class="section" id="case-studies">
+    <div class="section-heading">
+      <span class="section-label">05 · Case studies &amp; projects</span>
+      <h2 class="section-title">Case Studies &amp; Projects</h2>
+      <p class="section-intro">This section explores selected projects and professional experiences in greater detail. It looks at the context behind the work, the responsibilities involved, the approach taken and the progress or outcomes achieved. The collection will continue to grow as I develop and document more work.</p>
+    </div>
+
+    <div class="accordion-list">
+      <details class="accordion" id="financial-system">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Improving Administrative and Financial Systems</div>
+            <div class="accordion-summary">Wajabu Christian Junior Primary School · Financial administration and record-keeping.</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <div class="tag-list"><span class="tag">Administration</span><span class="tag">Financial records</span><span class="tag">Excel</span></div>
+          <p><strong>Background.</strong> Routine school administration involves keeping several connected records organised, including student fees, staff payments, inventory and expenditure.</p>
+          <p><strong>My role.</strong> I developed and maintain a linked, multi-sheet Excel workbook to support the organisation of these records.</p>
+          <p><strong>My approach.</strong> The workbook connects student fee records and term registers, staff information and payroll, inventory, expenditure logs and an annual summary. The aim is to reduce disconnected record-keeping and make information easier to review.</p>
+          <p><strong>Progress and evidence.</strong> The workbook is in use as an administrative tool. Selected screenshots are shown below; the full workbook is available to view on request.</p>
+          <div class="system-images">
+            <div><p class="image-caption">Dashboard view</p><img class="image-preview" src="portfolio_dashboard.png" alt="Dashboard view of the school financial administration workbook" loading="lazy"></div>
+            <div><p class="image-caption">Student register</p><img class="image-preview" src="portfolio_register.png" alt="Student register with payment tracking" loading="lazy"></div>
+            <div><p class="image-caption">Year summary</p><img class="image-preview" src="portfolio_year_summary.png" alt="Year summary in the school workbook" loading="lazy"></div>
+          </div>
+          <div class="work-note">The page presents selected screenshots rather than the full workbook. A copy can be made available for review on request.</div>
+          <div class="entry-links"><a class="text-link" href="mailto:mferrister@gmail.com?subject=Request%20to%20View%20School%20Financial%20Workbook">Request to view the workbook ↗</a></div>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Organisational Documentation and Administrative Support</div>
+            <div class="accordion-summary">My Shepherd Ministries · Administrative foundations and communications.</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <div class="tag-list"><span class="tag">Documentation</span><span class="tag">Administration</span><span class="tag">Communications</span></div>
+          <p><strong>Background.</strong> The organisation needed practical administrative and communication support as its work and activities developed.</p>
+          <p><strong>My role.</strong> I supported the director with administrative coordination, document organisation, communication materials and programme-related documentation.</p>
+          <p><strong>My approach.</strong> I helped organise shared files and correspondence, prepared standard documents and procedures, introduced meeting notes and action tracking, and developed written and visual communication materials.</p>
+          <p><strong>Progress and evidence.</strong> Examples of public-facing communications are available in the Selected Work &amp; Evidence section. Internal documents are not reproduced here.</p>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Developing an Organisational Impact Newsletter</div>
+            <div class="accordion-summary">Savannah Women's Health Africa · Three-month impact newsletter, Issue 2.</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <div class="tag-list"><span class="tag">Communications</span><span class="tag">Writing</span><span class="tag">Publication</span></div>
+          <p><strong>Background.</strong> The organisation needed a publication to bring together programme information and communicate recent activities and impact.</p>
+          <p><strong>My role.</strong> I supported the development and production of the three-month impact newsletter, Issue 2, published in July 2025.</p>
+          <p><strong>My approach.</strong> I worked on the content, writing and layout, bringing the available programme information together in a clear publication for readers and stakeholders.</p>
+          <p><strong>Evidence.</strong> The completed newsletter is available to read in the Selected Work &amp; Evidence section.</p>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Community Field Operations and Reporting</div>
+            <div class="accordion-summary">Legisco Uganda · Departmental documentation and operational reporting.</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <div class="tag-list"><span class="tag">Operations</span><span class="tag">Documentation</span><span class="tag">Reporting</span></div>
+          <p><strong>Background.</strong> Work in a developing community-focused organisation involved coordinating information across field teams, partners and project leadership.</p>
+          <p><strong>My role.</strong> I contributed to community field operations, departmental documentation and operational reporting.</p>
+          <p><strong>My approach.</strong> I helped develop departmental policies and procedures, coordinated updates from different teams and consolidated information into reports that supported internal monitoring and coordination.</p>
+          <p><strong>Evidence.</strong> Organisational documents and internal materials are not displayed here. This summary describes the nature of my contribution without reproducing confidential work.</p>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Partnership and Programme Coordination</div>
+            <div class="accordion-summary">BOS Africa · Team coordination, stakeholder communication and programme administration.</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <div class="tag-list"><span class="tag">Coordination</span><span class="tag">Partnerships</span><span class="tag">Programme support</span></div>
+          <p><strong>Background.</strong> Programme activities and partnership work require consistent communication, organised documentation and follow-through across a distributed team.</p>
+          <p><strong>My role.</strong> I provide administrative support for internal coordination, partnership communication and programme activities.</p>
+          <p><strong>My approach.</strong> My contribution includes maintaining task and action trackers, preparing meeting documentation, coordinating correspondence and supporting event and programme administration.</p>
+          <p><strong>Evidence.</strong> Internal documents and partnership records are not displayed. Visitors can learn more about the organisation through its public website and LinkedIn page in the Professional Experience section.</p>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">A Tuesday with an Operational Partner</div>
+            <div class="accordion-summary">Illustrative executive-support scenario for a distributed team.</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <div class="tag-list"><span class="tag">Illustrative case study</span><span class="tag">Executive support</span><span class="tag">Coordination</span></div>
+          <p>This is a hypothetical portfolio exercise, not a client engagement. It explores how an operational partner could support a CEO at a 12-person fintech company working across Johannesburg, Nairobi, Lagos and London.</p>
+          <p>The scenario considers meeting preparation, competing priorities, information organisation and follow-up across a distributed team. Any timelines, time savings or outcomes in the exercise are illustrative, not measured results.</p>
+          <div class="entry-links"><a class="text-link" href="tuesday.html" target="_blank" rel="noopener noreferrer">View illustrative case study ↗</a></div>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">How Amara's Company Runs</div>
+            <div class="accordion-summary">Illustrative business operating system for a hypothetical company.</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <div class="tag-list"><span class="tag">Illustrative case study</span><span class="tag">Systems design</span><span class="tag">Business operations</span></div>
+          <p>This is a hypothetical case study based on a 12-person fintech company working across Johannesburg, Nairobi, Lagos, London and Masaka. It explores a proposed operating system for organising financial records, documents and team coordination across locations.</p>
+          <p>The proposed design assigns different roles to Excel for financial tracking, Google Drive for document organisation and Notion for projects, tasks and operational coordination. It demonstrates a proposed approach, not a system implemented for a real client.</p>
+          <div class="entry-links"><a class="text-link" href="business_os.html" target="_blank" rel="noopener noreferrer">View illustrative case study ↗</a></div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 06. PROFESSIONAL DEVELOPMENT & TOOLS -->
+  <section class="section" id="development">
+    <div class="section-heading">
+      <span class="section-label">06 · Professional development</span>
+      <h2 class="section-title">Learning, development &amp; tools</h2>
+      <p class="section-intro">My professional development brings together my academic background, completed learning, practical tools and areas I am continuing to build. I am particularly focused on strengthening my understanding of business and organisational functions.</p>
+    </div>
+
+    <h3 class="subsection-title">Education &amp; completed learning</h3>
+    <div class="accordion-list">
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Bachelor of Social Work and Social Administration</div>
+            <div class="accordion-summary">Uganda Christian University · Graduated October 2022</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <p>My academic background provided a foundation in social work, social administration, working with people and understanding organisational and community contexts.</p>
+        </div>
+      </details>
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Professional Sport Management Certificate</div>
+            <div class="accordion-summary">International Olympic Committee · September 2026</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <p>Professional learning in sport management as part of my wider development across business and sport.</p>
+        </div>
+      </details>
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Sport Event Management Certificate</div>
+            <div class="accordion-summary">International Olympic Committee · September 2026</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <p>Professional learning focused on sport event management.</p>
+        </div>
+      </details>
+      <details class="accordion">
+        <summary>
+          <div class="accordion-heading">
+            <div class="accordion-title">Sports Marketing Essentials</div>
+            <div class="accordion-summary">Office Sports, in collaboration with Pepsi</div>
+          </div>
+        </summary>
+        <div class="accordion-content">
+          <p>Certificate in Sports Marketing Essentials, completed through Office Sports in collaboration with Pepsi.</p>
+        </div>
+      </details>
+    </div>
+
+    <h3 class="subsection-title">Tools I use</h3>
+    <p class="section-intro">These are tools I have used across communication, documentation, project coordination and administrative tracking. My experience varies by tool and task.</p>
+    <div class="accordion-list" style="margin-top:14px;">
+      <details class="accordion">
+        <summary><div class="accordion-heading"><div class="accordion-title">Communication &amp; collaboration</div><div class="accordion-summary">Email, calendars, meetings and online collaboration.</div></div></summary>
+        <div class="accordion-content"><p>Microsoft 365, Google Workspace, Zoho Mail, Zoom and webinar platforms.</p></div>
+      </details>
+      <details class="accordion">
+        <summary><div class="accordion-heading"><div class="accordion-title">Documentation &amp; presentations</div><div class="accordion-summary">Documents, presentations, templates and visual materials.</div></div></summary>
+        <div class="accordion-content"><p>Microsoft Word, PowerPoint, Google Docs, Google Slides and Canva.</p></div>
+      </details>
+      <details class="accordion">
+        <summary><div class="accordion-heading"><div class="accordion-title">Data &amp; project tracking</div><div class="accordion-summary">Spreadsheets, records, task lists and team workflows.</div></div></summary>
+        <div class="accordion-content"><p>Microsoft Excel, Google Sheets, Airtable, Notion, Asana and Monday.com.</p></div>
+      </details>
+    </div>
+
+    <h3 class="subsection-title">Current learning &amp; areas of development</h3>
+    <div class="about-text">
+      <p>I am currently learning QuickBooks as I strengthen my understanding of bookkeeping and finance administration. This is an area of development rather than a service or professional qualification I claim to have completed.</p>
+      <p>My wider development interests include business administration and management, organisational operations, executive support, finance administration, business strategy, partnerships and international business. These are areas I intend to explore through further learning and practical experience.</p>
+    </div>
+  </section>
+
+  <!-- 07. TESTIMONIALS -->
+  <section class="section" id="testimonials">
+    <div class="section-heading">
+      <span class="section-label">07 · Testimonials</span>
+      <h2 class="section-title">What colleagues say</h2>
+      <p class="section-intro">Feedback from people who have worked directly with me.</p>
+    </div>
+    <div class="testimonial-grid">
+      <article class="testimonial">
+        <div class="quote-mark" aria-hidden="true">“</div>
+        <blockquote class="quote-text">Ferrister joined us as Secretary and Administrative Assistant and immediately brought a level of organisation we had not had before. She is reliable, discreet and genuinely invested in the work. I would recommend her without hesitation for any administrative or coordination role.</blockquote>
+        <div class="quote-author">
+          <p class="author-name">Abraham Mulungi</p>
+          <p class="author-role">Bursar &amp; Co-Director, Wajabu Christian Junior Primary School</p>
+        </div>
+      </article>
+      <article class="testimonial">
+        <div class="quote-mark" aria-hidden="true">“</div>
+        <blockquote class="quote-text">I worked with Ferrister across two organisations, and she consistently delivered work that went beyond what was asked. Everything she produced was professional and well-structured. She always understood what we were trying to communicate and translated that into materials that genuinely represented us well. She is thorough, creative, respectful and positive, and adjusts to what is needed. I know she would be of great value and a great addition to any team or executive office.</blockquote>
+        <div class="quote-author">
+          <p class="author-name">Bernah Namutebi</p>
+          <p class="author-role">Director, My Shepherd Ministries &amp; Savannah Women's Health</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 08. LET'S WORK TOGETHER -->
+  <section class="section" id="working-together">
+    <div class="section-heading">
+      <span class="section-label">08 · Let's work together</span>
+      <h2 class="section-title">Let's Work Together</h2>
+      <p class="section-intro">I currently provide freelance administrative support, working with individuals and organisations that need help keeping their day-to-day activities organised and moving forward. My experience spans administrative and executive support, organisational coordination, communications, documentation and the development of practical systems.</p>
+      <p class="section-intro" style="margin-top:10px;">I enjoy work that requires attention to detail, clear communication and an understanding of what an organisation needs to keep its activities running effectively. As I continue to grow professionally, I am also interested in opportunities beyond administrative support, particularly across business operations, organisational management, project coordination, business support and other areas where I can contribute my existing experience while developing new capabilities.</p>
+    </div>
+
+    <h3 class="subsection-title">What I bring to a team</h3>
+    <p class="section-intro" style="margin-bottom:14px;">My experience has developed across several connected areas of administrative and organisational work. Select a heading to see more detail.</p>
+
+    <div class="accordion-list">
+      <details class="accordion">
+        <summary><div class="accordion-heading"><div class="accordion-title">Executive &amp; Leadership Support</div><div class="accordion-summary">Helping leaders organise commitments, meetings and follow-through.</div></div></summary>
+        <div class="accordion-content"><ul>
+          <li>Calendar, appointment and meeting coordination.</li>
+          <li>Scheduling across different time zones.</li>
+          <li>Meeting preparation, agendas, minutes and action tracking.</li>
+          <li>Executive correspondence and stakeholder communication.</li>
+          <li>Travel and event logistics where required.</li>
+          <li>Following up on leadership decisions and assigned actions.</li>
+        </ul></div>
+      </details>
+      <details class="accordion">
+        <summary><div class="accordion-heading"><div class="accordion-title">Communication &amp; Follow-Through</div><div class="accordion-summary">Keeping information organised and next steps visible.</div></div></summary>
+        <div class="accordion-content"><ul>
+          <li>Inbox organisation and correspondence management.</li>
+          <li>Professional writing, editing and proofreading.</li>
+          <li>Communication with partners, clients and stakeholders.</li>
+          <li>Tracking requests, deadlines and agreed actions.</li>
+          <li>Preparing invitations, follow-up messages and formal communication.</li>
+          <li>Coordinating information across teams and external contacts.</li>
+        </ul></div>
+      </details>
+      <details class="accordion">
+        <summary><div class="accordion-heading"><div class="accordion-title">Project &amp; Team Coordination</div><div class="accordion-summary">Bringing structure to shared work, responsibilities and activities.</div></div></summary>
+        <div class="accordion-content"><ul>
+          <li>Deliverable, task and action-item tracking.</li>
+          <li>Meeting, activity and programme coordination.</li>
+          <li>Maintaining task trackers and project records.</li>
+          <li>Supporting partnership and programme coordination.</li>
+          <li>Following up on pending activities and deadlines.</li>
+          <li>Helping distributed teams keep information and work organised.</li>
+        </ul></div>
+      </details>
+      <details class="accordion">
+        <summary><div class="accordion-heading"><div class="accordion-title">Administrative &amp; Financial Systems</div><div class="accordion-summary">Practical tools for record-keeping and operational visibility.</div></div></summary>
+        <div class="accordion-content"><ul>
+          <li>Inventory and procurement tracking.</li>
+          <li>Spreadsheet-based administrative and financial records.</li>
+          <li>Fee, expenditure and payroll record workflows.</li>
+          <li>Petty cash documentation and accountability records.</li>
+          <li>Filing and document organisation.</li>
+          <li>Budget-support documentation and administrative reporting.</li>
+        </ul><p>My finance-related experience is in administrative record-keeping and support. I am currently developing my bookkeeping knowledge and learning QuickBooks.</p></div>
+      </details>
+      <details class="accordion">
+        <summary><div class="accordion-heading"><div class="accordion-title">Organisational Documentation &amp; Reporting</div><div class="accordion-summary">Preparing documents that help organisations communicate and coordinate their work.</div></div></summary>
+        <div class="accordion-content"><ul>
+          <li>Reports, presentations and organisational profiles.</li>
+          <li>Standard operating procedures and internal guidelines.</li>
+          <li>Newsletters, programme reports and impact publications.</li>
+          <li>Funder and partner documentation.</li>
+          <li>Meeting records and supporting documents.</li>
+          <li>Templates and communication materials.</li>
+        </ul></div>
+      </details>
+    </div>
+
+    <h3 class="subsection-title">Areas I am open to exploring</h3>
+    <p class="section-intro">My current freelance work is centred on administrative support, but it is not the limit of my career direction. I am open to opportunities that allow me to apply my experience while learning and contributing across wider business functions.</p>
+    <div class="open-areas">
+      <span class="open-area">Business &amp; organisational operations</span>
+      <span class="open-area">Business administration &amp; management</span>
+      <span class="open-area">Executive &amp; business support</span>
+      <span class="open-area">Project &amp; programme coordination</span>
+      <span class="open-area">Organisational development</span>
+      <span class="open-area">Partnerships &amp; stakeholder coordination</span>
+      <span class="open-area">Finance administration</span>
+      <span class="open-area">International business</span>
+    </div>
+    <p class="contact-intro">If you have an opportunity or an idea you would like to discuss, I would be glad to hear from you.</p>
+    <div class="button-row">
+      <a class="cta-btn" href="mailto:mferrister@gmail.com">Get in touch ↗</a>
+      <a class="cta-btn outline" href="https://www.linkedin.com/in/ferrister-mirembe-2b4201278/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>Business • Sport</span>
+  <div class="entry-links" style="margin-top:0;">
+    <a class="text-link" href="https://www.linkedin.com/in/ferrister-mirembe-2b4201278/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    <a class="text-link" href="https://instagram.com/mferrister" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+    <a class="text-link" href="https://cmdsportafrica.substack.com" target="_blank" rel="noopener noreferrer">CMD Sport Africa ↗</a>
+    <a class="text-link" href="#top">Back to top ↑</a>
+  </div>
+</footer>
+</body>
+</html>
